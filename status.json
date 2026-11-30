@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:44:19.382Z",
+  "generatedAt": "2026-11-30T10:54:23.634Z",
   "inputs": [
     "https://itv2.940214.xyz/tv9402/interface.m3u",
     "./extra.m3u",
@@ -10,10 +10,10 @@
     "https://iptv-org.github.io/iptv/countries/tw.m3u",
     "https://iptv-org.github.io/iptv/countries/mo.m3u"
   ],
-  "total": 2221,
-  "alive": 1299,
-  "dead": 922,
-  "aliveRate": 58.5,
+  "total": 2227,
+  "alive": 1357,
+  "dead": 870,
+  "aliveRate": 60.9,
   "results": [
     {
       "name": "CCTV+ 1",
@@ -21,7 +21,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 885
+      "ms": 851
     },
     {
       "name": "CCTV+ 2",
@@ -29,7 +29,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 839
+      "ms": 703
     },
     {
       "name": "CCTV-1 综合",
@@ -37,7 +37,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 78
+      "ms": 274
     },
     {
       "name": "CCTV-10 科教",
@@ -45,7 +45,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 74
+      "ms": 245
     },
     {
       "name": "CCTV-11 戏曲",
@@ -53,7 +53,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 71
+      "ms": 250
     },
     {
       "name": "CCTV-12 社会与法",
@@ -61,7 +61,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 74
+      "ms": 252
     },
     {
       "name": "CCTV-13 新闻",
@@ -69,7 +69,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 77
+      "ms": 273
     },
     {
       "name": "CCTV-14 少儿",
@@ -77,7 +77,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 75
+      "ms": 254
     },
     {
       "name": "CCTV-15 音乐",
@@ -85,7 +85,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 74
+      "ms": 247
     },
     {
       "name": "CCTV-16 奥林匹克",
@@ -93,7 +93,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "unknown",
-      "ms": 47
+      "ms": 132
     },
     {
       "name": "CCTV-17 农业农村",
@@ -101,7 +101,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 80
+      "ms": 252
     },
     {
       "name": "CCTV-2 财经",
@@ -109,7 +109,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 86
+      "ms": 266
     },
     {
       "name": "CCTV-3 综艺",
@@ -117,7 +117,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 73
+      "ms": 250
     },
     {
       "name": "CCTV-7 国防军事",
@@ -125,7 +125,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 86
+      "ms": 268
     },
     {
       "name": "CCTV-8 电视剧",
@@ -133,7 +133,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 84
+      "ms": 263
     },
     {
       "name": "CCTV-8K 超高清",
@@ -141,7 +141,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 70
+      "ms": 242
     },
     {
       "name": "CCTV-9 纪录",
@@ -149,7 +149,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 630
+      "ms": 535
     },
     {
       "name": "CCTV-Billiards",
@@ -157,7 +157,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 118
+      "ms": 184
     },
     {
       "name": "CCTV-Culture of Quality SD",
@@ -165,7 +165,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 151
+      "ms": 1211
     },
     {
       "name": "CCTV-Golf & Tennis",
@@ -173,7 +173,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 136
+      "ms": 187
     },
     {
       "name": "CCTV-Nostalgia Theater",
@@ -181,7 +181,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 118
+      "ms": 184
     },
     {
       "name": "CCTV-Storm Football",
@@ -189,7 +189,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 123
+      "ms": 190
     },
     {
       "name": "CCTV-Storm Music",
@@ -197,7 +197,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 122
+      "ms": 181
     },
     {
       "name": "CCTV-Storm Theater",
@@ -205,7 +205,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 118
+      "ms": 183
     },
     {
       "name": "CCTV-The First Theater",
@@ -213,7 +213,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 106
+      "ms": 149
     },
     {
       "name": "CCTV-Weapon & Technology",
@@ -221,7 +221,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 117
+      "ms": 90
     },
     {
       "name": "CCTV-Women's Fashion SD",
@@ -229,7 +229,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 118
+      "ms": 152
     },
     {
       "name": "湖南卫视",
@@ -237,7 +237,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1616
+      "ms": 1460
     },
     {
       "name": "湖南卫视 (线路2)",
@@ -245,7 +245,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1351
+      "ms": 745
     },
     {
       "name": "东南卫视",
@@ -253,7 +253,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2134
+      "ms": 2389
     },
     {
       "name": "人间卫视",
@@ -261,7 +261,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 496
+      "ms": 784
     },
     {
       "name": "内蒙古卫视",
@@ -269,7 +269,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2492
+      "ms": 1851
     },
     {
       "name": "广东卫视",
@@ -277,7 +277,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1780
+      "ms": 1472
     },
     {
       "name": "新疆卫视",
@@ -285,7 +285,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 655
+      "ms": 1171
     },
     {
       "name": "河北卫视",
@@ -293,7 +293,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4244
+      "ms": 3454
     },
     {
       "name": "甘肃卫视",
@@ -301,7 +301,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 461
+      "ms": 392
     },
     {
       "name": "西藏卫视",
@@ -309,7 +309,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3292
+      "ms": 2782
     },
     {
       "name": "西藏藏语卫视",
@@ -317,7 +317,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4141
+      "ms": 3492
     },
     {
       "name": "黑龙江卫视",
@@ -326,7 +326,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 3714
+      "ms": 2340
     },
     {
       "name": "吉林乡村频道",
@@ -334,7 +334,7 @@
       "ok": false,
       "httpStatus": 567,
       "kind": "unknown",
-      "ms": 5316
+      "ms": 3116
     },
     {
       "name": "吉林乡村频道 (线路2)",
@@ -342,7 +342,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5155
+      "ms": 5544
     },
     {
       "name": "哈尔滨影视频道",
@@ -350,7 +350,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5012
+      "ms": 3519
     },
     {
       "name": "哈尔滨影视频道 (线路2)",
@@ -358,7 +358,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4610
+      "ms": 3179
     },
     {
       "name": "哈尔滨新闻综合频道",
@@ -366,7 +366,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5335
+      "ms": 3558
     },
     {
       "name": "哈尔滨新闻综合频道 (线路2)",
@@ -374,7 +374,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4833
+      "ms": 3237
     },
     {
       "name": "广州综合频道",
@@ -382,7 +382,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6512
+      "ms": 4467
     },
     {
       "name": "广州综合频道 (线路2)",
@@ -390,16 +390,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5730
+      "ms": 5062
     },
     {
       "name": "荆门新闻综合频道",
       "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "fetch failed",
-      "ms": 5766
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5331
     },
     {
       "name": "荆门新闻综合频道 (线路2)",
@@ -407,7 +406,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5652
+      "ms": 4859
     },
     {
       "name": "ABN China",
@@ -415,7 +414,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5275
+      "ms": 4644
     },
     {
       "name": "Angel TV Chinese",
@@ -423,7 +422,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6161
+      "ms": 5191
     },
     {
       "name": "Baicheng TV",
@@ -431,7 +430,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7547
+      "ms": 6275
     },
     {
       "name": "Bread TV",
@@ -439,7 +438,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5752
+      "ms": 4966
     },
     {
       "name": "TV BRICS Chinese",
@@ -447,7 +446,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7024
+      "ms": 5372
     },
     {
       "name": "VoA TV China",
@@ -455,7 +454,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5348
+      "ms": 4798
     },
     {
       "name": "万荣综合",
@@ -463,7 +462,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 611
+      "ms": 494
     },
     {
       "name": "上虞新闻综合",
@@ -472,7 +471,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "东丰综合",
@@ -480,7 +479,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6671
+      "ms": 5684
     },
     {
       "name": "东莞新闻综合频道",
@@ -488,7 +487,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 7287
+      "ms": 5843
     },
     {
       "name": "乐至综合",
@@ -496,7 +495,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 409
+      "ms": 326
     },
     {
       "name": "九台综合",
@@ -504,7 +503,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7286
+      "ms": 6355
     },
     {
       "name": "云和新闻综合",
@@ -512,16 +511,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7892
+      "ms": 6875
     },
     {
       "name": "云霄综合",
       "url": "https://live.zzyxxw.com:2443/live/xwzh.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 7272
     },
     {
       "name": "仁寿综合",
@@ -529,7 +527,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7368
+      "ms": 7424
     },
     {
       "name": "伊犁经济法制",
@@ -546,7 +544,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6495
+      "ms": 7224
     },
     {
       "name": "余姚综合",
@@ -560,56 +558,50 @@
     {
       "name": "余杭综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 7999
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 7856
     },
     {
       "name": "六安公共",
       "url": "http://ls.qingting.fm/live/1794199.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 7834
     },
     {
       "name": "六安新闻综合",
       "url": "http://ls.qingting.fm/live/267.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 7811
     },
     {
       "name": "兰州文旅频道",
       "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 7520
     },
     {
       "name": "兰州新闻综合频道",
       "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6939
     },
     {
       "name": "兰溪新闻综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6645
     },
     {
       "name": "兵团八师石河子新闻综合",
@@ -618,7 +610,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "剑阁综合",
@@ -627,7 +619,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "北京新闻",
@@ -635,34 +627,31 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1010
+      "ms": 506
     },
     {
       "name": "南京新闻综合",
       "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6637
     },
     {
       "name": "南宁影视娱乐",
       "url": "http://hls.nntv.cn/nnlive/YSYL_244.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 7605
     },
     {
       "name": "双辽综合",
       "url": "http://stream3.jlntv.cn:80/aac_slgb/playlist.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 7879
     },
     {
       "name": "古县综合",
@@ -671,7 +660,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "句容生活",
@@ -680,79 +669,71 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "吉林市频道",
       "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
       "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "httpStatus": 567,
+      "kind": "unknown",
+      "ms": 7463
     },
     {
       "name": "吉林影视频道",
       "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
       "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "httpStatus": 567,
+      "kind": "unknown",
+      "ms": 6936
     },
     {
       "name": "吉林生活频道",
       "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
       "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "httpStatus": 567,
+      "kind": "unknown",
+      "ms": 6871
     },
     {
       "name": "哈尔滨娱乐",
       "url": "https://stream.hrbtv.net/ylpd/sd/live.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6189
     },
     {
       "name": "哈尔滨生活",
       "url": "http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5069
     },
     {
       "name": "哈尔滨资讯",
       "url": "http://stream.hrbtv.net/zxpd/sd/live.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5150
     },
     {
       "name": "哈尔滨都市咨询",
       "url": "http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4782
     },
     {
       "name": "嘉兴新闻综合",
       "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4449
     },
     {
       "name": "四川科教",
@@ -760,16 +741,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1781
+      "ms": 642
     },
     {
       "name": "四平广播电视台",
       "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4014
     },
     {
       "name": "大宁综合",
@@ -783,11 +763,10 @@
     {
       "name": "太谷新闻综合",
       "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5255
     },
     {
       "name": "夹江新闻综合",
@@ -796,25 +775,23 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8002
     },
     {
       "name": "安多卫视",
       "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5020
     },
     {
       "name": "安徽导视",
       "url": "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5500
     },
     {
       "name": "定襄综合",
@@ -831,35 +808,32 @@
       "ok": false,
       "httpStatus": 0,
       "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 7999
+      "error": "fetch failed",
+      "ms": 6316
     },
     {
       "name": "山东新闻",
       "url": "http://ls.qingting.fm/live/60180.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 502
     },
     {
       "name": "山东生活",
       "url": "http://ls.qingting.fm/live/60260.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 7999
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 556
     },
     {
       "name": "嵊州新闻综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 214
     },
     {
       "name": "嵊泗综合",
@@ -867,16 +841,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1081
+      "ms": 307
     },
     {
       "name": "平泉综合",
       "url": "https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6201
     },
     {
       "name": "平湖新闻综合",
@@ -884,16 +857,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 955
+      "ms": 267
     },
     {
       "name": "平遥新闻综合",
       "url": "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5920
     },
     {
       "name": "广东民生",
@@ -901,7 +873,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 446
+      "ms": 848
     },
     {
       "name": "广元公共",
@@ -910,7 +882,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "广元综合",
@@ -924,20 +896,18 @@
     {
       "name": "广安公共",
       "url": "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6041
     },
     {
       "name": "广州新闻",
       "url": "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 7999
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6451
     },
     {
       "name": "广德生活",
@@ -951,11 +921,10 @@
     {
       "name": "广西国际",
       "url": "https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6335
     },
     {
       "name": "广西综艺旅游频道",
@@ -963,7 +932,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 477
+      "ms": 391
     },
     {
       "name": "庆元新闻综合",
@@ -971,7 +940,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 277
+      "ms": 238
     },
     {
       "name": "庆元综合",
@@ -979,7 +948,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 247
+      "ms": 213
     },
     {
       "name": "康巴卫视",
@@ -987,7 +956,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 492
+      "ms": 421
     },
     {
       "name": "开化新闻综合",
@@ -995,34 +964,31 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 255
+      "ms": 239
     },
     {
       "name": "张掖新闻综合",
       "url": "https://play.kankanlive.com/live/1720583434627241.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6788
     },
     {
       "name": "德惠综合",
       "url": "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 7122
     },
     {
       "name": "怀仁综合",
       "url": "https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 7665
     },
     {
       "name": "文山州公共",
@@ -1030,8 +996,8 @@
       "ok": false,
       "httpStatus": 0,
       "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 7999
+      "error": "fetch failed",
+      "ms": 7071
     },
     {
       "name": "文山州新闻综合",
@@ -1039,8 +1005,8 @@
       "ok": false,
       "httpStatus": 0,
       "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "error": "fetch failed",
+      "ms": 7021
     },
     {
       "name": "文成新闻综合",
@@ -1048,7 +1014,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 271
+      "ms": 230
     },
     {
       "name": "新昌新闻综合",
@@ -1065,7 +1031,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 249
+      "ms": 241
     },
     {
       "name": "新沂生活",
@@ -1073,8 +1039,8 @@
       "ok": false,
       "httpStatus": 0,
       "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "error": "fetch failed",
+      "ms": 7249
     },
     {
       "name": "新疆电视台2套",
@@ -1083,7 +1049,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "新疆电视台3套",
@@ -1092,25 +1058,23 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "新野综合",
       "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8",
       "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "httpStatus": 403,
+      "kind": "unknown",
+      "ms": 5932
     },
     {
       "name": "新闻综合",
       "url": "https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6997
     },
     {
       "name": "旺苍新闻综合",
@@ -1118,26 +1082,24 @@
       "ok": false,
       "httpStatus": 0,
       "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "error": "fetch failed",
+      "ms": 5990
     },
     {
       "name": "昌黎综合",
       "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5223
     },
     {
       "name": "晋江电视台",
       "url": "http://stream.jinjiang.tv/1/sd/live.m3u8?zfud",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4667
     },
     {
       "name": "普陀电视台",
@@ -1155,25 +1117,23 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 7999
+      "ms": 8000
     },
     {
       "name": "来宾综合",
       "url": "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4880
     },
     {
       "name": "松潘新闻综合",
       "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4625
     },
     {
       "name": "松阳综合",
@@ -1181,43 +1141,39 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 252
+      "ms": 4204
     },
     {
       "name": "柳河综合",
       "url": "http://stream3.jlntv.cn:80/aac_lhgb/sd/live.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 7999
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3789
     },
     {
       "name": "桦甸综合",
       "url": "http://stream9.jlntv.cn:80/aac_huadiangb/playlist.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3962
     },
     {
       "name": "梅河口综合",
       "url": "http://stream3.jlntv.cn:80/aac_mhkgb/playlist.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3205
     },
     {
       "name": "楚雄新闻频道",
       "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3866
     },
     {
       "name": "武义新闻综合",
@@ -1225,25 +1181,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 276
+      "ms": 2984
     },
     {
       "name": "武汉一台新闻综合",
       "url": "https://ls.qingting.fm/live/20198/64k.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2951
     },
     {
       "name": "武进生活",
       "url": "http://live.wjyanghu.com/live/CH2.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6059
     },
     {
       "name": "永嘉新闻综合",
@@ -1251,7 +1205,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 267
+      "ms": 3044
     },
     {
       "name": "永城综合",
@@ -1259,7 +1213,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 7285
+      "ms": 2483
     },
     {
       "name": "江夏新闻综合",
@@ -1267,25 +1221,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 735
+      "ms": 608
     },
     {
       "name": "汪清综合",
       "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4267
     },
     {
       "name": "汶川新闻综合",
       "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3126
     },
     {
       "name": "汾西综合",
@@ -1299,11 +1251,10 @@
     {
       "name": "沐川综合",
       "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3423
     },
     {
       "name": "河北农民",
@@ -1311,16 +1262,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7803
+      "ms": 3241
     },
     {
       "name": "河北都市",
       "url": "https://radio.pull.hebtv.com/live/hebnczx.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4598
     },
     {
       "name": "泸县新闻综合",
@@ -1329,7 +1279,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 7936
+      "ms": 3389
     },
     {
       "name": "洞头综合",
@@ -1337,25 +1287,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 264
+      "ms": 3026
     },
     {
       "name": "浙江休闲台",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3348
     },
     {
       "name": "浙江公共新闻",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3193
     },
     {
       "name": "浙江国际",
@@ -1369,56 +1317,50 @@
     {
       "name": "浙江少儿",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3003
     },
     {
       "name": "浙江教科",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2875
     },
     {
       "name": "浙江教科影视",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3052
     },
     {
       "name": "浙江教育",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2873
     },
     {
       "name": "浙江数码时代",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2817
     },
     {
       "name": "浙江新闻",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2739
     },
     {
       "name": "浙江民生",
@@ -1426,7 +1368,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7230
+      "ms": 2724
     },
     {
       "name": "浙江民生休闲",
@@ -1434,25 +1376,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7043
+      "ms": 2933
     },
     {
       "name": "浙江生活",
       "url": "http://ls.qingting.fm/live/1099.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2801
     },
     {
       "name": "浙江留学",
       "url": "http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2512
     },
     {
       "name": "浙江经济生活",
@@ -1460,7 +1400,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6477
+      "ms": 2114
     },
     {
       "name": "浙江经视",
@@ -1468,25 +1408,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5816
+      "ms": 1671
     },
     {
       "name": "浙江遂昌",
       "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 216
     },
     {
       "name": "浙江钱江都市",
       "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 1727
     },
     {
       "name": "浙江钱江频道",
@@ -1494,7 +1432,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4300
+      "ms": 1368
     },
     {
       "name": "海南新闻",
@@ -1502,7 +1440,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4461
+      "ms": 1561
     },
     {
       "name": "海宁新闻综合",
@@ -1510,7 +1448,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5238
+      "ms": 3314
     },
     {
       "name": "清河经济综艺",
@@ -1518,7 +1456,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4579
+      "ms": 1215
     },
     {
       "name": "湖南经济频道",
@@ -1526,31 +1464,34 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4273
+      "ms": 1449
     },
     {
       "name": "湖州公共民生",
       "url": "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 3461
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "湖州文化娱乐",
       "url": "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 4501
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8001
     },
     {
       "name": "湖州新闻综合",
       "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 4441
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "潮州公共频道",
@@ -1558,7 +1499,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 450
+      "ms": 1420
     },
     {
       "name": "灌阳新闻综合",
@@ -1566,7 +1507,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3691
+      "ms": 538
     },
     {
       "name": "烟台公共",
@@ -1584,7 +1525,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "烟台经济科技",
@@ -1593,7 +1534,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "玛纳斯综合",
@@ -1601,7 +1542,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 542
+      "ms": 494
     },
     {
       "name": "璧山综合",
@@ -1609,7 +1550,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 781
+      "ms": 618
     },
     {
       "name": "甘南县综合",
@@ -1617,7 +1558,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4547
+      "ms": 1919
     },
     {
       "name": "甘孜综合",
@@ -1626,7 +1567,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8002
     },
     {
       "name": "甘肃经济",
@@ -1634,7 +1575,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4883
+      "ms": 2261
     },
     {
       "name": "甘肃都市",
@@ -1642,7 +1583,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4884
+      "ms": 2287
     },
     {
       "name": "番禺综合",
@@ -1651,7 +1592,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "白银综合",
@@ -1659,7 +1600,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4351
+      "ms": 2440
     },
     {
       "name": "磐石综合",
@@ -1667,7 +1608,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5544
+      "ms": 1533
     },
     {
       "name": "祁门综合",
@@ -1675,7 +1616,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6081
+      "ms": 3518
     },
     {
       "name": "福州少儿",
@@ -1683,16 +1624,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5763
+      "ms": 5893
     },
     {
       "name": "福州生活",
       "url": "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6437
     },
     {
       "name": "福建新闻",
@@ -1700,7 +1640,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4591
+      "ms": 3194
     },
     {
       "name": "福建经济",
@@ -1708,7 +1648,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4440
+      "ms": 3102
     },
     {
       "name": "绍兴公共",
@@ -1734,7 +1674,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4505
+      "ms": 214
     },
     {
       "name": "缙云综合",
@@ -1742,7 +1682,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4390
+      "ms": 3015
     },
     {
       "name": "舒兰新闻综合",
@@ -1750,15 +1690,16 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6283
+      "ms": 2598
     },
     {
       "name": "苍南新闻综合",
       "url": "https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 6771
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8001
     },
     {
       "name": "苏州文化生活",
@@ -1766,7 +1707,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5571
+      "ms": 2918
     },
     {
       "name": "苏州新闻综合",
@@ -1774,7 +1715,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5359
+      "ms": 2598
     },
     {
       "name": "苏州生活资讯",
@@ -1782,7 +1723,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4966
+      "ms": 2979
     },
     {
       "name": "苏州社会经济",
@@ -1790,7 +1731,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4265
+      "ms": 2499
     },
     {
       "name": "荥经综合",
@@ -1798,7 +1739,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6343
+      "ms": 3221
     },
     {
       "name": "荥阳综合",
@@ -1806,7 +1747,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 3085
+      "ms": 1251
     },
     {
       "name": "营山电视台",
@@ -1814,7 +1755,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3554
+      "ms": 1884
     },
     {
       "name": "萧山新闻综合",
@@ -1822,7 +1763,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3457
+      "ms": 2396
     },
     {
       "name": "萧山生活",
@@ -1830,7 +1771,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5877
+      "ms": 2115
     },
     {
       "name": "萧山综合",
@@ -1838,7 +1779,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5597
+      "ms": 216
     },
     {
       "name": "衡水公共",
@@ -1846,7 +1787,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 511
+      "ms": 1820
     },
     {
       "name": "衡阳新闻综合",
@@ -1854,7 +1795,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5986
+      "ms": 1936
     },
     {
       "name": "衢江新闻综合",
@@ -1862,16 +1803,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 270
+      "ms": 273
     },
     {
       "name": "西宁新闻综合",
       "url": "https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "fetch failed",
-      "ms": 5102
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 1789
     },
     {
       "name": "诸暨新闻综合",
@@ -1879,7 +1819,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5994
+      "ms": 1131
     },
     {
       "name": "象山新闻综合",
@@ -1887,7 +1827,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 262
+      "ms": 217
     },
     {
       "name": "象山综合",
@@ -1895,7 +1835,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5224
+      "ms": 1178
     },
     {
       "name": "赤峰新闻综合频道",
@@ -1903,7 +1843,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6294
+      "ms": 1487
     },
     {
       "name": "辉南新闻综合",
@@ -1911,7 +1851,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5995
+      "ms": 1075
     },
     {
       "name": "辽宁都市",
@@ -1919,7 +1859,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6307
+      "ms": 1142
     },
     {
       "name": "通化县综合",
@@ -1927,7 +1867,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 341
+      "ms": 1374
     },
     {
       "name": "通化广播电视台",
@@ -1935,7 +1875,7 @@
       "ok": false,
       "httpStatus": 567,
       "kind": "unknown",
-      "ms": 6114
+      "ms": 693
     },
     {
       "name": "遂昌综合",
@@ -1943,7 +1883,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 254
+      "ms": 233
     },
     {
       "name": "邯郸公共频道",
@@ -1951,7 +1891,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5890
+      "ms": 734
     },
     {
       "name": "邯郸新闻",
@@ -1959,7 +1899,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5624
+      "ms": 734
     },
     {
       "name": "邯郸科技教育",
@@ -1967,7 +1907,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5723
+      "ms": 634
     },
     {
       "name": "都市剧场",
@@ -1975,7 +1915,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 514
+      "ms": 578
     },
     {
       "name": "金川新闻综合",
@@ -1983,7 +1923,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 785
+      "ms": 1746
     },
     {
       "name": "钱江都市",
@@ -1991,7 +1931,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5417
+      "ms": 621
     },
     {
       "name": "铜梁综合",
@@ -1999,7 +1939,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3756
+      "ms": 647
     },
     {
       "name": "铜陵新闻综合",
@@ -2007,7 +1947,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5189
+      "ms": 1672
     },
     {
       "name": "镇江新闻综合",
@@ -2015,7 +1955,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5880
+      "ms": 1029
     },
     {
       "name": "长子综合",
@@ -2023,7 +1963,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5949
+      "ms": 871
     },
     {
       "name": "长沙新闻综合",
@@ -2031,7 +1971,7 @@
       "ok": false,
       "httpStatus": 404,
       "kind": "unknown",
-      "ms": 1517
+      "ms": 528
     },
     {
       "name": "长白山电视台",
@@ -2039,7 +1979,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 343
+      "ms": 286
     },
     {
       "name": "陕西公共",
@@ -2047,7 +1987,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5126
+      "ms": 489
     },
     {
       "name": "雅安新闻综合",
@@ -2055,7 +1995,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7439
+      "ms": 3337
     },
     {
       "name": "青岛经济生活",
@@ -2063,7 +2003,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5369
+      "ms": 1333
     },
     {
       "name": "青岛都市",
@@ -2071,7 +2011,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5197
+      "ms": 1332
     },
     {
       "name": "青川综合",
@@ -2079,7 +2019,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4369
+      "ms": 1247
     },
     {
       "name": "青田电视台",
@@ -2087,7 +2027,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 224
+      "ms": 234
     },
     {
       "name": "靖宇综合",
@@ -2095,7 +2035,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4531
+      "ms": 2236
     },
     {
       "name": "靖江新闻综合",
@@ -2103,7 +2043,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 602
+      "ms": 1515
     },
     {
       "name": "韩国EBS少儿",
@@ -2111,7 +2051,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4609
+      "ms": 1753
     },
     {
       "name": "黑龙江文体",
@@ -2120,7 +2060,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 3688
+      "ms": 1707
     },
     {
       "name": "黑龙江新闻",
@@ -2128,7 +2068,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4719
+      "ms": 554
     },
     {
       "name": "黑龙江都市",
@@ -2137,7 +2077,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 3320
+      "ms": 1675
     },
     {
       "name": "龙井综合",
@@ -2145,7 +2085,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3813
+      "ms": 2046
     },
     {
       "name": "龙泉新闻综合",
@@ -2153,7 +2093,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 310
+      "ms": 287
     },
     {
       "name": "龙游新闻综合",
@@ -2161,7 +2101,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 997
+      "ms": 193
     },
     {
       "name": "龙游生活娱乐",
@@ -2169,7 +2109,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 261
+      "ms": 216
     },
     {
       "name": "1987年春晚",
@@ -2177,7 +2117,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2709
+      "ms": 1852
     },
     {
       "name": "1988年春晚",
@@ -2185,7 +2125,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2671
+      "ms": 2461
     },
     {
       "name": "1989年春晚",
@@ -2193,7 +2133,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2493
+      "ms": 2418
     },
     {
       "name": "1993年春晚",
@@ -2201,7 +2141,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2690
+      "ms": 3028
     },
     {
       "name": "1994年春晚",
@@ -2209,7 +2149,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2436
+      "ms": 2485
     },
     {
       "name": "1995年春晚",
@@ -2217,7 +2157,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2305
+      "ms": 2659
     },
     {
       "name": "1996年春晚",
@@ -2225,7 +2165,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2278
+      "ms": 2527
     },
     {
       "name": "2000年春晚",
@@ -2233,7 +2173,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2431
+      "ms": 2946
     },
     {
       "name": "2001年春晚",
@@ -2241,7 +2181,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2411
+      "ms": 2598
     },
     {
       "name": "2002年春晚",
@@ -2249,7 +2189,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2414
+      "ms": 2748
     },
     {
       "name": "2003年春晚",
@@ -2257,7 +2197,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2340
+      "ms": 3082
     },
     {
       "name": "2004年春晚",
@@ -2265,7 +2205,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1735
+      "ms": 2577
     },
     {
       "name": "2005年春晚",
@@ -2273,7 +2213,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1629
+      "ms": 2566
     },
     {
       "name": "2006年春晚",
@@ -2281,7 +2221,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1568
+      "ms": 2534
     },
     {
       "name": "2007年春晚",
@@ -2289,7 +2229,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1463
+      "ms": 2316
     },
     {
       "name": "2009年春晚",
@@ -2297,7 +2237,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1495
+      "ms": 2267
     },
     {
       "name": "2010年春晚",
@@ -2305,7 +2245,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1456
+      "ms": 2044
     },
     {
       "name": "2013年春晚",
@@ -2313,7 +2253,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1305
+      "ms": 1942
     },
     {
       "name": "2014年春晚",
@@ -2321,7 +2261,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1304
+      "ms": 1939
     },
     {
       "name": "2018年春晚",
@@ -2329,7 +2269,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1207
+      "ms": 2166
     },
     {
       "name": "2024年春晚",
@@ -2337,7 +2277,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5192
+      "ms": 2880
     },
     {
       "name": "2025年春晚",
@@ -2345,7 +2285,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 2734
+      "ms": 3442
     },
     {
       "name": "2026-11-07 12:26:35",
@@ -2353,7 +2293,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2395
+      "ms": 2793
     },
     {
       "name": "CGTN纪录",
@@ -2361,7 +2301,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2723
+      "ms": 3024
     },
     {
       "name": "CGTN西语",
@@ -2369,23 +2309,25 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1983
+      "ms": 2166
     },
     {
       "name": "Yichang Sanxia General Channel",
       "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 3195
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "Yichang Sanxia Travel & Life Channel",
       "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 3113
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "Zhejiang International Channel",
@@ -2393,7 +2335,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 282
+      "ms": 162
     },
     {
       "name": "七龙珠",
@@ -2401,7 +2343,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 7882
+      "ms": 7773
     },
     {
       "name": "万州三峡移民",
@@ -2418,7 +2360,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1094
+      "ms": 217
     },
     {
       "name": "上虞新商都",
@@ -2426,7 +2368,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2957
+      "ms": 3745
     },
     {
       "name": "中华小当家",
@@ -2434,7 +2376,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 7594
+      "ms": 7691
     },
     {
       "name": "中国蓝新闻",
@@ -2442,7 +2384,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3145
+      "ms": 2480
     },
     {
       "name": "之江纪录",
@@ -2450,7 +2392,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3284
+      "ms": 163
     },
     {
       "name": "余姚姚江文化",
@@ -2458,7 +2400,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 249
+      "ms": 227
     },
     {
       "name": "余杭未来E",
@@ -2466,7 +2408,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4946
+      "ms": 266
     },
     {
       "name": "倩女幽魂人间道",
@@ -2474,7 +2416,7 @@
       "ok": false,
       "httpStatus": 404,
       "kind": "unknown",
-      "ms": 3911
+      "ms": 3328
     },
     {
       "name": "倩女幽魂妖魔道",
@@ -2482,7 +2424,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4301
+      "ms": 2984
     },
     {
       "name": "倩女幽魂道道道",
@@ -2490,7 +2432,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3919
+      "ms": 2969
     },
     {
       "name": "句容党建",
@@ -2498,7 +2440,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4473
+      "ms": 5838
     },
     {
       "name": "句容影院",
@@ -2506,7 +2448,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4319
+      "ms": 5365
     },
     {
       "name": "固镇新闻",
@@ -2514,15 +2456,16 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4532
+      "ms": 5975
     },
     {
       "name": "奎屯哈萨克语",
       "url": "http://218.84.12.186:8002/hls/main/playlist.m3u8?zxinjd",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 601
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "寒战",
@@ -2530,7 +2473,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 6181
+      "ms": 6918
     },
     {
       "name": "常熟民生",
@@ -2539,7 +2482,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 7999
     },
     {
       "name": "平湖民生休闲",
@@ -2547,7 +2490,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4199
+      "ms": 5381
     },
     {
       "name": "延边2",
@@ -2555,7 +2498,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4589
+      "ms": 5443
     },
     {
       "name": "开化国家公园",
@@ -2563,7 +2506,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 329
+      "ms": 708
     },
     {
       "name": "我不是药神",
@@ -2571,7 +2514,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 5620
+      "ms": 6745
     },
     {
       "name": "拆弹专家1",
@@ -2579,7 +2522,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 5021
+      "ms": 6234
     },
     {
       "name": "拆弹专家2",
@@ -2587,7 +2530,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 5567
+      "ms": 6499
     },
     {
       "name": "敦化一套",
@@ -2595,16 +2538,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4682
+      "ms": 5661
     },
     {
       "name": "新沂新闻",
       "url": "http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd\"",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "fetch failed",
-      "ms": 3644
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4886
     },
     {
       "name": "梨园",
@@ -2612,7 +2554,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4549
+      "ms": 5605
     },
     {
       "name": "武进新闻",
@@ -2620,15 +2562,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4574
+      "ms": 5793
     },
     {
       "name": "海绵宝宝",
       "url": "https://live.metshop.top/douyu/3949681",
       "ok": true,
       "httpStatus": 200,
-      "kind": "media",
-      "ms": 5802
+      "kind": "hls",
+      "ms": 6272
     },
     {
       "name": "渭源新闻",
@@ -2636,7 +2578,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4453
+      "ms": 4760
     },
     {
       "name": "滦平新闻",
@@ -2644,7 +2586,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4474
+      "ms": 4937
     },
     {
       "name": "电影嫣然影厅",
@@ -2652,7 +2594,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 5793
+      "ms": 5585
     },
     {
       "name": "电影战争片",
@@ -2660,7 +2602,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 4213
+      "ms": 2984
     },
     {
       "name": "电影搞笑喜剧",
@@ -2668,7 +2610,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 5474
+      "ms": 2424
     },
     {
       "name": "电影梁家辉",
@@ -2676,7 +2618,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 5256
+      "ms": 3367
     },
     {
       "name": "电影犯罪片",
@@ -2684,7 +2626,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 6666
+      "ms": 2370
     },
     {
       "name": "电影蜘蛛侠",
@@ -2692,16 +2634,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 6530
+      "ms": 2827
     },
     {
       "name": "电影谍战",
       "url": "http://live.metshop.top/huya/21059585?cdn=alicdn",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "media",
+      "ms": 2918
     },
     {
       "name": "电影谍战片",
@@ -2709,7 +2650,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 6148
+      "ms": 1196
     },
     {
       "name": "电影贺岁",
@@ -2717,7 +2658,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 5552
+      "ms": 1500
     },
     {
       "name": "电影高分动作",
@@ -2725,7 +2666,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 4146
+      "ms": 1014
     },
     {
       "name": "笑傲江湖",
@@ -2733,7 +2674,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2029
+      "ms": 591
     },
     {
       "name": "笑看风云",
@@ -2741,7 +2682,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1958
+      "ms": 1364
     },
     {
       "name": "第一财经",
@@ -2749,7 +2690,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1682
+      "ms": 1063
     },
     {
       "name": "精品体育",
@@ -2757,7 +2698,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 892
+      "ms": 265
     },
     {
       "name": "纬来体育",
@@ -2765,7 +2706,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 864
+      "ms": 371
     },
     {
       "name": "罪犯电影",
@@ -2773,7 +2714,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2384
+      "ms": 956
     },
     {
       "name": "西游记2",
@@ -2781,7 +2722,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2324
+      "ms": 1142
     },
     {
       "name": "让子弹飞",
@@ -2789,7 +2730,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 3153
+      "ms": 2287
     },
     {
       "name": "谍战电影",
@@ -2797,7 +2738,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 5363
+      "ms": 1817
     },
     {
       "name": "贺岁电影",
@@ -2805,7 +2746,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2049
+      "ms": 926
     },
     {
       "name": "足球频道",
@@ -2813,7 +2754,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1813
+      "ms": 162
     },
     {
       "name": "野蛮亲家",
@@ -2821,7 +2762,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2507
+      "ms": 1927
     },
     {
       "name": "金川乡村",
@@ -2829,7 +2770,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2094
+      "ms": 1209
     },
     {
       "name": "金庸武侠",
@@ -2837,7 +2778,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2152
+      "ms": 2620
     },
     {
       "name": "金枝欲孽",
@@ -2845,7 +2786,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2966
+      "ms": 2713
     },
     {
       "name": "鉴证实录",
@@ -2853,7 +2794,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 992
+      "ms": 629
     },
     {
       "name": "长影频道",
@@ -2861,7 +2802,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2702
+      "ms": 6743
     },
     {
       "name": "长白朝语",
@@ -2869,7 +2810,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3281
+      "ms": 1308
     },
     {
       "name": "陀枪师姐",
@@ -2877,7 +2818,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2878
+      "ms": 2540
     },
     {
       "name": "音乐欣赏",
@@ -2885,7 +2826,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 343
+      "ms": 272
     },
     {
       "name": "音乐现场",
@@ -2893,7 +2834,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3804
+      "ms": 2006
     },
     {
       "name": "黄渤电影",
@@ -2901,7 +2842,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 600
+      "ms": 685
     },
     {
       "name": "2026-11-29 03:29:57",
@@ -2909,7 +2850,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 524
+      "ms": 440
     },
     {
       "name": "CCTV-4",
@@ -2917,7 +2858,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 85
+      "ms": 258
     },
     {
       "name": "CCTV-13",
@@ -2925,15 +2866,16 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2412
+      "ms": 2038
     },
     {
       "name": "CCTV-4欧洲",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 6129
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8001
     },
     {
       "name": "天津卫视",
@@ -2941,7 +2883,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 796
+      "ms": 462
     },
     {
       "name": "山西卫视",
@@ -2949,7 +2891,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 571
+      "ms": 421
     },
     {
       "name": "内蒙古卫视",
@@ -2957,7 +2899,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2654
+      "ms": 2472
     },
     {
       "name": "吉林卫视",
@@ -2965,7 +2907,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 393
+      "ms": 331
     },
     {
       "name": "浙江卫视",
@@ -2973,15 +2915,16 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2401
+      "ms": 2428
     },
     {
       "name": "浙江卫视",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 2531
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "浙江卫视",
@@ -2989,7 +2932,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2554
+      "ms": 2943
     },
     {
       "name": "浙江卫视",
@@ -2997,7 +2940,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2562
+      "ms": 3093
     },
     {
       "name": "江西卫视",
@@ -3005,7 +2948,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 373
+      "ms": 311
     },
     {
       "name": "湖南卫视",
@@ -3013,7 +2956,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3254
+      "ms": 3431
     },
     {
       "name": "延边卫视",
@@ -3021,7 +2964,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4010
+      "ms": 5537
     },
     {
       "name": "延边卫视",
@@ -3029,7 +2972,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3981
+      "ms": 6850
     },
     {
       "name": "台视新闻",
@@ -3037,7 +2980,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4043
+      "ms": 5614
     },
     {
       "name": "TVBS",
@@ -3045,39 +2988,41 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 84
+      "ms": 64
     },
     {
-      "name": "CCTV8",
-      "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "name": "CCTV-6 电影频道",
+      "url": "https://piccpndks.v.kcdnvip.com/audio/cctv6_2/index.m3u8",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1451
+      "ms": 6918
     },
     {
       "name": "CCTV-9 纪录",
-      "url": "https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=a8fa9358e2e17ee66d5c6e2314e388d4",
+      "url": "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=74e29118fb7722f46874204741c0bad8",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4948
+      "ms": 6887
     },
     {
       "name": "CCTV17",
-      "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 5896
+      "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8001
     },
     {
       "name": "CCTV怀旧剧场",
       "url": "https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 5836
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "CCTV文化精品",
@@ -3085,7 +3030,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 5754
+      "ms": 7971
     },
     {
       "name": "CCTV第一剧场",
@@ -3093,15 +3038,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 5733
-    },
-    {
-      "name": "CGNT 新闻频道",
-      "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 4319
+      "ms": 7900
     },
     {
       "name": "CGTN",
@@ -3109,7 +3046,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3858
+      "ms": 6202
     },
     {
       "name": "CGTN俄语",
@@ -3117,7 +3054,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3558
+      "ms": 5965
     },
     {
       "name": "CGTN法语",
@@ -3125,7 +3062,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3414
+      "ms": 5955
     },
     {
       "name": "CGTN纪录",
@@ -3133,7 +3070,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3201
+      "ms": 5485
     },
     {
       "name": "CGTN阿语",
@@ -3141,15 +3078,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3153
+      "ms": 5399
     },
     {
       "name": "兵器科技",
-      "url": "https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+      "url": "https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 4553
+      "ms": 6920
     },
     {
       "name": "熊猫直播",
@@ -3157,7 +3094,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4097
+      "ms": 5948
     },
     {
       "name": "风云剧场",
@@ -3165,7 +3102,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 4287
+      "ms": 6421
     },
     {
       "name": "东方卫视",
@@ -3173,7 +3110,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4283
+      "ms": 6118
     },
     {
       "name": "东方卫视4K",
@@ -3181,7 +3118,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3501
+      "ms": 5832
     },
     {
       "name": "内蒙古卫视",
@@ -3189,7 +3126,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 580
+      "ms": 379
     },
     {
       "name": "农林卫视",
@@ -3197,16 +3134,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 442
+      "ms": 187
     },
     {
       "name": "凤凰卫视台",
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzw",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6922
     },
     {
       "name": "厦门卫视",
@@ -3215,7 +3151,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "四川卫视",
@@ -3223,7 +3159,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 4226
+      "ms": 3104
     },
     {
       "name": "宁夏卫视",
@@ -3231,16 +3167,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 221
+      "ms": 187
     },
     {
       "name": "安多卫视",
       "url": "https://liveout.xntv.tv/a65jur/96iln2.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "fetch failed",
-      "ms": 2237
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2713
     },
     {
       "name": "延边卫视",
@@ -3248,7 +3183,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 342
+      "ms": 186
     },
     {
       "name": "江苏卫视4K",
@@ -3256,7 +3191,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2753
+      "ms": 2666
     },
     {
       "name": "河北卫视",
@@ -3264,7 +3199,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 221
+      "ms": 187
     },
     {
       "name": "浙江卫视",
@@ -3272,7 +3207,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 236
+      "ms": 2074
     },
     {
       "name": "海南卫视",
@@ -3280,7 +3215,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 339
+      "ms": 369
     },
     {
       "name": "海峡卫视",
@@ -3288,7 +3223,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 221
+      "ms": 180
     },
     {
       "name": "澳门卫视",
@@ -3296,7 +3231,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7414
+      "ms": 4071
     },
     {
       "name": "西藏卫视",
@@ -3304,7 +3239,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 368
+      "ms": 295
     },
     {
       "name": "贵州卫视",
@@ -3312,7 +3247,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1684
+      "ms": 1505
     },
     {
       "name": "陕西卫视",
@@ -3320,15 +3255,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1667
-    },
-    {
-      "name": "第一财经",
-      "url": "http://8.138.7.223/tv/shtv.php?id=dycj",
-      "ok": false,
-      "httpStatus": 200,
-      "kind": "unknown",
-      "ms": 733
+      "ms": 1494
     },
     {
       "name": "纪实人文",
@@ -3336,7 +3263,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "unknown",
-      "ms": 556
+      "ms": 806
     },
     {
       "name": "纪实科教",
@@ -3344,7 +3271,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 221
+      "ms": 185
     },
     {
       "name": "鬼吹灯之云南虫谷",
@@ -3352,7 +3279,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 6317
+      "ms": 4218
     },
     {
       "name": "鬼吹灯之精绝古城",
@@ -3360,7 +3287,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 6185
+      "ms": 3560
     },
     {
       "name": "东森财经新闻",
@@ -3368,7 +3295,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1374
+      "ms": 1244
     },
     {
       "name": "东丰",
@@ -3376,7 +3303,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2739
+      "ms": 1815
     },
     {
       "name": "九台",
@@ -3384,7 +3311,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3062
+      "ms": 1556
     },
     {
       "name": "双辽",
@@ -3392,7 +3319,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3030
+      "ms": 2317
     },
     {
       "name": "敦化一套",
@@ -3400,7 +3327,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2405
+      "ms": 1671
     },
     {
       "name": "柳河",
@@ -3408,7 +3335,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3473
+      "ms": 2443
     },
     {
       "name": "桦甸",
@@ -3416,7 +3343,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4857
+      "ms": 1469
     },
     {
       "name": "汪清",
@@ -3424,7 +3351,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2451
+      "ms": 1522
     },
     {
       "name": "珲春新闻",
@@ -3432,7 +3359,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4607
+      "ms": 1427
     },
     {
       "name": "白山公共",
@@ -3440,7 +3367,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3528
+      "ms": 1453
     },
     {
       "name": "磐石",
@@ -3448,7 +3375,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3974
+      "ms": 1634
     },
     {
       "name": "舒兰新闻",
@@ -3456,7 +3383,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3803
+      "ms": 2130
     },
     {
       "name": "辉南新闻",
@@ -3464,7 +3391,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3942
+      "ms": 1846
     },
     {
       "name": "通化县",
@@ -3472,7 +3399,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4431
+      "ms": 1786
     },
     {
       "name": "靖宇",
@@ -3480,7 +3407,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4310
+      "ms": 1980
     },
     {
       "name": "龙井",
@@ -3488,16 +3415,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4791
+      "ms": 1999
     },
     {
       "name": "井研综合",
       "url": "http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5013
     },
     {
       "name": "叙州新闻综合",
@@ -3505,33 +3431,39 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5013
+      "ms": 2500
     },
     {
       "name": "名山综合",
       "url": "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2922
     },
     {
       "name": "广安公共",
       "url": "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "fetch failed",
-      "ms": 4078
-    },
-    {
-      "name": "金川新闻综合",
-      "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4284
+      "ms": 3340
+    },
+    {
+      "name": "汶川新闻综合",
+      "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 1993
+    },
+    {
+      "name": "津南一套",
+      "url": "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5131
     },
     {
       "name": "大立电视台",
@@ -3539,7 +3471,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4567
+      "ms": 2329
     },
     {
       "name": "RT News（英语国际）",
@@ -3547,7 +3479,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5646
+      "ms": 2496
     },
     {
       "name": "亳州农村",
@@ -3555,15 +3487,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4822
+      "ms": 3749
     },
     {
       "name": "浙江国际",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 296
+      "ms": 2186
+    },
+    {
+      "name": "浙江经济生活",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 222
     },
     {
       "name": "邵氏影院",
@@ -3575,20 +3515,12 @@
       "ms": 8001
     },
     {
-      "name": "太谷新闻综合",
-      "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 3927
-    },
-    {
       "name": "东莞新闻综合",
       "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4015
+      "ms": 3096
     },
     {
       "name": "南国都市",
@@ -3596,7 +3528,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3674
+      "ms": 2243
     },
     {
       "name": "南国都市4K",
@@ -3604,7 +3536,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3919
+      "ms": 2353
     },
     {
       "name": "广东体育",
@@ -3612,7 +3544,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "html",
-      "ms": 6199
+      "ms": 3901
     },
     {
       "name": "广东珠江",
@@ -3620,7 +3552,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "html",
-      "ms": 6095
+      "ms": 3864
     },
     {
       "name": "广州竞赛",
@@ -3628,15 +3560,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 439
-    },
-    {
-      "name": "广州综合",
-      "url": "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 3668
+      "ms": 179
     },
     {
       "name": "龙华卡通",
@@ -3644,15 +3568,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "html",
-      "ms": 7416
-    },
-    {
-      "name": "龙华戏剧",
-      "url": "https://cdn8.163189.xyz/live/lhxj/stream.m3u8",
-      "ok": false,
-      "httpStatus": 200,
-      "kind": "html",
-      "ms": 7382
+      "ms": 3695
     },
     {
       "name": "龙华日韩",
@@ -3660,31 +3576,15 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "html",
-      "ms": 7241
+      "ms": 3587
     },
     {
       "name": "龙华洋片",
       "url": "https://cdn8.163189.xyz/live/lhyp/stream.m3u8",
       "ok": false,
-      "httpStatus": 200,
-      "kind": "html",
-      "ms": 7131
-    },
-    {
-      "name": "龙华电影",
-      "url": "https://cdn8.163189.xyz/live/lhdy/stream.m3u8",
-      "ok": false,
-      "httpStatus": 200,
-      "kind": "html",
-      "ms": 7012
-    },
-    {
-      "name": "龙华经典",
-      "url": "https://cdn8.163189.xyz/live/lhjd/stream.m3u8",
-      "ok": false,
       "httpStatus": 429,
       "kind": "unknown",
-      "ms": 2992
+      "ms": 2154
     },
     {
       "name": "龙门飞甲",
@@ -3692,7 +3592,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3291
+      "ms": 2519
     },
     {
       "name": "南宁都市生活",
@@ -3700,16 +3600,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4125
-    },
-    {
-      "name": "兵团五师双河新闻综合",
-      "url": "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 2985
     },
     {
       "name": "奎屯汉语",
@@ -3717,7 +3608,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1619
+      "ms": 483
     },
     {
       "name": "玛纳斯",
@@ -3725,7 +3616,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1556
+      "ms": 495
     },
     {
       "name": "南京教科",
@@ -3733,7 +3624,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3328
+      "ms": 2205
     },
     {
       "name": "苏州4K",
@@ -3741,32 +3632,24 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3567
+      "ms": 2328
     },
     {
-      "name": "辽宁都市",
-      "url": "http://120.76.248.139/live/bfgd/4200000068.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 444
-    },
-    {
-      "name": "任丘综合",
-      "url": "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 2843
-    },
-    {
-      "name": "兴隆综合",
-      "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
+      "name": "镇江二套社会民生",
+      "url": "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8",
       "ok": false,
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
+    },
+    {
+      "name": "辽宁都市",
+      "url": "http://dassby.qqff.top:99/live/辽宁都市/index.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2084
     },
     {
       "name": "河北4K",
@@ -3774,7 +3657,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5301
+      "ms": 2754
     },
     {
       "name": "河北公共",
@@ -3782,25 +3665,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7237
+      "ms": 3601
     },
     {
       "name": "河北农民",
-      "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001
+      "url": "http://1.94.31.214/php/hebei.php?id=nmpd",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2865
     },
     {
       "name": "河北少儿",
       "url": "http://1.94.31.214/php/hebei.php?id=sekj",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "fetch failed",
-      "ms": 6597
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2696
     },
     {
       "name": "河北影视",
@@ -3808,7 +3689,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7236
+      "ms": 2716
     },
     {
       "name": "河北经济",
@@ -3816,16 +3697,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7910
+      "ms": 2426
     },
     {
       "name": "河北都市",
       "url": "http://1.94.31.214/php/hebei.php?id=hbds",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "fetch failed",
-      "ms": 6604
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3019
     },
     {
       "name": "西安新闻",
@@ -3833,33 +3713,39 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 389
+      "ms": 368
     },
     {
       "name": "邢台生活",
       "url": "https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
-    },
-    {
-      "name": "邢台综合",
-      "url": "https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6712
+      "ms": 1818
+    },
+    {
+      "name": "邢台综合",
+      "url": "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 1557
     },
     {
       "name": "精灵宝可梦",
       "url": "https://live.metshop.top/huya/23749096",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8000
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2804
+    },
+    {
+      "name": "上虞文化影院",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2070
     },
     {
       "name": "东阳影视生活",
@@ -3867,23 +3753,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6537
+      "ms": 1969
     },
     {
       "name": "义乌新闻综合",
       "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 6329
-    },
-    {
-      "name": "之江纪录",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 5606
+      "ok": false,
+      "httpStatus": 403,
+      "kind": "unknown",
+      "ms": 2829
     },
     {
       "name": "余姚姚江文化",
@@ -3891,7 +3769,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5929
+      "ms": 2179
     },
     {
       "name": "余姚综合",
@@ -3899,15 +3777,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5884
+      "ms": 2146
     },
     {
-      "name": "余杭未来E",
+      "name": "余杭未来E频道",
       "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6011
+      "ms": 3029
     },
     {
       "name": "余杭综合频道",
@@ -3915,7 +3793,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6503
+      "ms": 2511
     },
     {
       "name": "嘉兴新闻综合",
@@ -3923,7 +3801,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 7620
+      "ms": 333
     },
     {
       "name": "平湖民生休闲",
@@ -3931,15 +3809,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4300
+      "ms": 2051
     },
     {
-      "name": "庆元综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?",
+      "name": "开化国家公园",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4283
+      "ms": 2660
     },
     {
       "name": "数码时代",
@@ -3947,7 +3825,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4166
+      "ms": 1925
     },
     {
       "name": "文成综合",
@@ -3955,48 +3833,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 6716
+      "ms": 4442
     },
     {
-      "name": "松阳综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?",
+      "name": "浙江数码时代",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 5900
-    },
-    {
-      "name": "武义新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 5484
-    },
-    {
-      "name": "洞头综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 4401
-    },
-    {
-      "name": "浙江少儿",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 3905
-    },
-    {
-      "name": "浙江教科影视",
-      "url": "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 7999
+      "ms": 1875
     },
     {
       "name": "浙江新闻",
@@ -4004,47 +3849,56 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3936
+      "ms": 163
     },
     {
       "name": "浙江民生",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8001
+    },
+    {
+      "name": "浙江民生休闲",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3848
+      "ms": 1816
     },
     {
       "name": "浙江经济",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3657
+      "ms": 1966
     },
     {
-      "name": "缙云综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?",
+      "name": "浙江钱江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3256
+      "ms": 1967
+    },
+    {
+      "name": "萧山新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2122
     },
     {
       "name": "萧山生活",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 3247
-    },
-    {
-      "name": "萧山生活频道",
       "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 251
+      "ms": 2732
     },
     {
       "name": "诸暨新闻综合",
@@ -4052,15 +3906,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4118
-    },
-    {
-      "name": "龙游生活娱乐",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 3018
+      "ms": 1832
     },
     {
       "name": "朝阳新闻综合",
@@ -4068,24 +3914,24 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 442
+      "ms": 373
     },
     {
       "name": "凤凰中文",
-      "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv",
+      "url": "http://r.jdshipin.com/cCCzW",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 1150
+    },
+    {
+      "name": "凤凰资讯",
+      "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
       "ok": false,
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 944
-    },
-    {
-      "name": "凤凰资讯",
-      "url": "http://r.jdshipin.com/0Rp07",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 2709
+      "ms": 869
     },
     {
       "name": "凤凰资讯台",
@@ -4093,7 +3939,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2666
+      "ms": 1136
     },
     {
       "name": "凤凰香港",
@@ -4101,7 +3947,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2635
+      "ms": 849
     },
     {
       "name": "凤凰香港台",
@@ -4109,7 +3955,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2630
+      "ms": 776
     },
     {
       "name": "凤凰香港高清",
@@ -4117,7 +3963,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2631
+      "ms": 678
     },
     {
       "name": "刘德华电影",
@@ -4125,7 +3971,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2644
+      "ms": 478
     },
     {
       "name": "功夫电影",
@@ -4133,7 +3979,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2998
+      "ms": 924
     },
     {
       "name": "古天乐电影",
@@ -4141,7 +3987,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 3263
+      "ms": 522
     },
     {
       "name": "周星驰电影",
@@ -4149,7 +3995,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1823
+      "ms": 504
     },
     {
       "name": "强森电影",
@@ -4157,7 +4003,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2442
+      "ms": 844
     },
     {
       "name": "怪兽电影",
@@ -4165,7 +4011,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 572
+      "ms": 538
     },
     {
       "name": "成龙电影",
@@ -4173,7 +4019,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1053
+      "ms": 742
     },
     {
       "name": "战争电影",
@@ -4181,7 +4027,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 991
+      "ms": 1025
     },
     {
       "name": "末日电影合集",
@@ -4189,7 +4035,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2654
+      "ms": 2976
     },
     {
       "name": "李连杰电影",
@@ -4197,7 +4043,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 589
+      "ms": 337
     },
     {
       "name": "林正英电影",
@@ -4205,7 +4051,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 742
+      "ms": 506
     },
     {
       "name": "枪战电影",
@@ -4213,7 +4059,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 909
+      "ms": 312
     },
     {
       "name": "武侠电影",
@@ -4221,7 +4067,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 849
+      "ms": 1015
     },
     {
       "name": "沈腾电影",
@@ -4229,7 +4075,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 763
+      "ms": 782
     },
     {
       "name": "特种兵之火凤凰",
@@ -4237,7 +4083,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 579
+      "ms": 310
     },
     {
       "name": "狄仁杰电影",
@@ -4245,7 +4091,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 894
+      "ms": 1095
     },
     {
       "name": "玄幻电影",
@@ -4253,7 +4099,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1318
+      "ms": 916
     },
     {
       "name": "王晶电影",
@@ -4261,7 +4107,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 947
+      "ms": 711
     },
     {
       "name": "甄子丹电影",
@@ -4269,7 +4115,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 926
+      "ms": 539
     },
     {
       "name": "电影丧尸片",
@@ -4277,7 +4123,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 745
+      "ms": 1193
     },
     {
       "name": "电影八点档",
@@ -4285,7 +4131,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 700
+      "ms": 1055
     },
     {
       "name": "电影刘德华",
@@ -4293,7 +4139,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 464
+      "ms": 553
     },
     {
       "name": "电影功夫片",
@@ -4301,7 +4147,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 605
+      "ms": 537
     },
     {
       "name": "电影动作电影",
@@ -4309,7 +4155,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2813
+      "ms": 745
     },
     {
       "name": "电影周星星",
@@ -4317,7 +4163,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 3296
+      "ms": 890
     },
     {
       "name": "电影喜剧专场",
@@ -4325,7 +4171,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 3392
+      "ms": 1413
     },
     {
       "name": "韩国电影1",
@@ -4333,7 +4179,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 190
+      "ms": 344
     },
     {
       "name": "韩国电影2",
@@ -4341,7 +4187,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 231
+      "ms": 503
     },
     {
       "name": "嘉峪关综合",
@@ -4349,7 +4195,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2042
+      "ms": 568
     },
     {
       "name": "天祝综合",
@@ -4357,7 +4203,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2317
+      "ms": 762
     },
     {
       "name": "永昌综合",
@@ -4365,7 +4211,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2607
+      "ms": 744
     },
     {
       "name": "西峰综合",
@@ -4373,23 +4219,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2556
-    },
-    {
-      "name": "云霄综合",
-      "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 2639
-    },
-    {
-      "name": "浙江经视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 193
+      "ms": 665
     },
     {
       "name": "福建公共",
@@ -4397,7 +4227,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 3002
+      "ms": 383
     },
     {
       "name": "福建旅游",
@@ -4405,7 +4235,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2974
+      "ms": 346
+    },
+    {
+      "name": "福建综合",
+      "url": "http://8.138.7.223/tv/fjtv1.php?id=fjzh",
+      "ok": false,
+      "httpStatus": 502,
+      "kind": "unknown",
+      "ms": 1100
     },
     {
       "name": "辽宁体育",
@@ -4413,15 +4251,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2394
+      "ms": 164
     },
     {
       "name": "辽宁公共",
-      "url": "http://120.76.248.139/live/bfgd/4200000077.m3u8",
+      "url": "http://120.76.248.139/live/bfgd/4200000481.m3u8",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 354
+      "ms": 187
     },
     {
       "name": "辽宁北方",
@@ -4429,7 +4267,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "unknown",
-      "ms": 558
+      "ms": 483
     },
     {
       "name": "辽宁影视",
@@ -4437,7 +4275,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2362
+      "ms": 448
     },
     {
       "name": "辽宁影视剧",
@@ -4445,7 +4283,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 442
+      "ms": 400
     },
     {
       "name": "辽宁教育青少",
@@ -4453,23 +4291,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 444
+      "ms": 370
     },
     {
       "name": "辽宁生活",
-      "url": "http://120.76.248.139/live/bfgd/4200000073.m3u8",
+      "url": "http://dassby.qqff.top:99/live/辽宁生活/index.m3u8",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 443
+      "ms": 167
     },
     {
       "name": "辽宁经济",
-      "url": "http://120.76.248.139/live/bfgd/4200000480.m3u8",
+      "url": "http://dassby.qqff.top:99/live/辽宁经济/index.m3u8",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 444
+      "ms": 387
     },
     {
       "name": "辽宁青少",
@@ -4477,7 +4315,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2288
+      "ms": 379
     },
     {
       "name": "江津新闻",
@@ -4485,7 +4323,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 492
+      "ms": 403
     },
     {
       "name": "都市青春",
@@ -4493,15 +4331,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 389
-    },
-    {
-      "name": "陕西新闻咨询",
-      "url": "http://112.46.105.20:8009/hls/18/index.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 391
+      "ms": 317
     },
     {
       "name": "陕西秦腔",
@@ -4509,7 +4339,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 393
+      "ms": 317
     },
     {
       "name": "陕西银龄",
@@ -4517,7 +4347,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 392
+      "ms": 315
     },
     {
       "name": "七台河新闻综合",
@@ -4525,7 +4355,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4423
+      "ms": 1079
     },
     {
       "name": "哈尔滨娱乐",
@@ -4533,7 +4363,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2273
+      "ms": 331
     },
     {
       "name": "西安都市",
@@ -4541,7 +4371,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 386
+      "ms": 320
     },
     {
       "name": "HOY78",
@@ -4549,15 +4379,15 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "html",
-      "ms": 2394
+      "ms": 145
     },
     {
       "name": "HOY TV",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=hoytv",
+      "url": "http://r.jdshipin.com/sFw4S",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 178
+      "ms": 313
     },
     {
       "name": "TVBS新闻台",
@@ -4565,7 +4395,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 341
+      "ms": 271
     },
     {
       "name": "TVB明珠台",
@@ -4573,7 +4403,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "unknown",
-      "ms": 4371
+      "ms": 5426
     },
     {
       "name": "TVB翡翠台 1080P",
@@ -4581,15 +4411,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2359
+      "ms": 469
     },
     {
-      "name": "VIUTV",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
+      "name": "ViuTV",
+      "url": "http://r.jdshipin.com/TcKr2",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 115
+      "ms": 24
     },
     {
       "name": "三立戏剧",
@@ -4597,7 +4427,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 341
+      "ms": 269
     },
     {
       "name": "八大戏剧台",
@@ -4605,7 +4435,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 348
+      "ms": 269
     },
     {
       "name": "华丽翡翠台",
@@ -4613,7 +4443,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 337
+      "ms": 128
     },
     {
       "name": "华视HD",
@@ -4621,7 +4451,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1968
+      "ms": 424
     },
     {
       "name": "台视新闻",
@@ -4629,7 +4459,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 102
+      "ms": 65
     },
     {
       "name": "寰宇新闻台",
@@ -4637,7 +4467,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1639
+      "ms": 409
     },
     {
       "name": "无线新闻",
@@ -4645,7 +4475,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 265
+      "ms": 161
     },
     {
       "name": "无线新闻台",
@@ -4653,7 +4483,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 183
+      "ms": 158
     },
     {
       "name": "明珠台",
@@ -4661,7 +4491,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 349
+      "ms": 669
     },
     {
       "name": "民视新闻HD",
@@ -4669,7 +4499,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1315
+      "ms": 350
     },
     {
       "name": "纬来精采",
@@ -4677,15 +4507,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 171
+      "ms": 270
     },
     {
       "name": "翡翠台",
-      "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct4",
+      "url": "http://r.jdshipin.com/GeWKr",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1428
+      "ms": 58
     },
     {
       "name": "翡翠台4K",
@@ -4693,7 +4523,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "html",
-      "ms": 1108
+      "ms": 410
     },
     {
       "name": "翡翠台北美版",
@@ -4701,15 +4531,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1219
+      "ms": 494
     },
     {
       "name": "TVB星河",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=xinghe",
+      "url": "http://r.jdshipin.com/sXuuD",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 349
+      "ms": 330
     },
     {
       "name": "永夜星河",
@@ -4717,7 +4547,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1207
+      "ms": 894
     },
     {
       "name": "TVB娱乐新闻台",
@@ -4725,7 +4555,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 203
+      "ms": 188
     },
     {
       "name": "中视新闻",
@@ -4733,15 +4563,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 641
+      "ms": 305
+    },
+    {
+      "name": "新闻咨询",
+      "url": "http://112.46.105.20:8009/hls/18/index.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 159
     },
     {
       "name": "五星体育",
       "url": "http://8.138.7.223/tv/shtv.php?id=wxty",
       "ok": false,
-      "httpStatus": 200,
+      "httpStatus": 403,
       "kind": "unknown",
-      "ms": 687
+      "ms": 2413
     },
     {
       "name": "澳门体育",
@@ -4749,15 +4587,16 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "html",
-      "ms": 531
+      "ms": 192
     },
     {
       "name": "冰冰影剧",
       "url": "http://www.goodiptv.club/douyu/74374",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 4977
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "华语影视",
@@ -4765,15 +4604,16 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 954
+      "ms": 5642
     },
     {
       "name": "古装武侠",
       "url": "http://www.goodiptv.club/douyu/2793084",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 4832
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 7999
     },
     {
       "name": "斗鱼港剧",
@@ -4781,23 +4621,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1427
+      "ms": 6124
     },
     {
       "name": "橙记港剧",
       "url": "http://www.goodiptv.club/douyu/4549169",
       "ok": true,
       "httpStatus": 200,
-      "kind": "media",
-      "ms": 2475
+      "kind": "hls",
+      "ms": 6478
     },
     {
       "name": "热门港剧",
       "url": "http://www.goodiptv.club/douyu/5522351",
       "ok": true,
       "httpStatus": 200,
-      "kind": "media",
-      "ms": 4543
+      "kind": "hls",
+      "ms": 6083
     },
     {
       "name": "经典剧集",
@@ -4805,15 +4645,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 591
+      "ms": 6101
     },
     {
       "name": "贝爷求生",
       "url": "http://www.goodiptv.club/douyu/9661369",
       "ok": true,
       "httpStatus": 200,
-      "kind": "media",
-      "ms": 3410
+      "kind": "hls",
+      "ms": 6060
     },
     {
       "name": "名侦探柯南",
@@ -4821,7 +4661,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 635
+      "ms": 704
     },
     {
       "name": "哆啦A梦",
@@ -4829,7 +4669,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 650
+      "ms": 501
     },
     {
       "name": "RT Doc-Русский（俄语纪录）",
@@ -4837,7 +4677,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1845
+      "ms": 1417
     },
     {
       "name": "RT Documentary（英语纪录）",
@@ -4845,7 +4685,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1855
+      "ms": 1447
     },
     {
       "name": "风云音乐",
@@ -4853,7 +4693,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 84
+      "ms": 67
     },
     {
       "name": "澳门综艺",
@@ -4861,7 +4701,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "html",
-      "ms": 46
+      "ms": 38
     },
     {
       "name": "ABC News Live",
@@ -4869,7 +4709,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1438
+      "ms": 995
     },
     {
       "name": "Arirang",
@@ -4877,7 +4717,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2053
+      "ms": 1585
     },
     {
       "name": "Astro AOD",
@@ -4885,7 +4725,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 363
+      "ms": 401
+    },
+    {
+      "name": "Beautiful Life TV",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 1269
     },
     {
       "name": "Bloomberg Asia",
@@ -4893,7 +4741,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1388
+      "ms": 770
     },
     {
       "name": "CBC News",
@@ -4901,7 +4749,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1366
+      "ms": 698
     },
     {
       "name": "CNA",
@@ -4909,7 +4757,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1610
+      "ms": 561
     },
     {
       "name": "CTi News",
@@ -4917,7 +4765,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 90
+      "ms": 56
     },
     {
       "name": "DW",
@@ -4933,7 +4781,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 83
+      "ms": 57
     },
     {
       "name": "Genius Go Go Go",
@@ -4941,7 +4789,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 74
+      "ms": 81
     },
     {
       "name": "Good",
@@ -4949,7 +4797,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1772
+      "ms": 829
     },
     {
       "name": "Good 2",
@@ -4957,7 +4805,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1725
+      "ms": 891
     },
     {
       "name": "JP1",
@@ -4965,7 +4813,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 76
+      "ms": 54
     },
     {
       "name": "KPop",
@@ -4973,7 +4821,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 84
+      "ms": 58
     },
     {
       "name": "Momo 1",
@@ -4981,7 +4829,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 75
+      "ms": 344
     },
     {
       "name": "Momo 2",
@@ -4989,7 +4837,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 77
+      "ms": 61
     },
     {
       "name": "Newsmax",
@@ -4997,7 +4845,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1250
+      "ms": 479
     },
     {
       "name": "NOW NEWS",
@@ -5013,7 +4861,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 80
+      "ms": 77
     },
     {
       "name": "NU2",
@@ -5021,7 +4869,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 74
+      "ms": 77
     },
     {
       "name": "Pet Club TV",
@@ -5029,7 +4877,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4383
+      "ms": 3134
     },
     {
       "name": "RT Arabic（阿语）",
@@ -5037,7 +4885,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3444
+      "ms": 2133
     },
     {
       "name": "RT Balkan （塞尔维亚语）",
@@ -5045,16 +4893,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2631
+      "ms": 1718
     },
     {
       "name": "RT DE（德语）",
       "url": "https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "fetch failed",
-      "ms": 2540
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2975
     },
     {
       "name": "RT Español（西语）",
@@ -5062,7 +4909,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 4479
+      "ms": 2943
     },
     {
       "name": "RT Français（法语）",
@@ -5070,7 +4917,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3919
+      "ms": 3514
     },
     {
       "name": "RTHK31",
@@ -5078,7 +4925,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 168
+      "ms": 219
     },
     {
       "name": "RTHK32",
@@ -5086,7 +4933,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 166
+      "ms": 195
     },
     {
       "name": "Supreme Master TV",
@@ -5094,7 +4941,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2926
+      "ms": 2159
     },
     {
       "name": "Taiwan Plus TV",
@@ -5102,7 +4949,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 83
+      "ms": 59
     },
     {
       "name": "Trace Sports",
@@ -5110,15 +4957,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2824
+      "ms": 2234
     },
     {
       "name": "TVB Plus",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=j2",
+      "url": "http://r.jdshipin.com/Nr5jq",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 116
+      "ms": 39
     },
     {
       "name": "Wild Earth",
@@ -5126,7 +4973,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2972
+      "ms": 2522
     },
     {
       "name": "WionNews",
@@ -5134,7 +4981,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3540
+      "ms": 2597
     },
     {
       "name": "三国演义",
@@ -5142,7 +4989,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 896
+      "ms": 957
     },
     {
       "name": "与凤行",
@@ -5150,7 +4997,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 425
+      "ms": 707
     },
     {
       "name": "中华特产",
@@ -5158,7 +5005,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 430
+      "ms": 304
     },
     {
       "name": "乌龙闯情关",
@@ -5166,7 +5013,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 3733
+      "ms": 791
     },
     {
       "name": "乐游频道",
@@ -5174,7 +5021,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "unknown",
-      "ms": 481
+      "ms": 464
     },
     {
       "name": "亚洲武侠",
@@ -5182,7 +5029,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 187
+      "ms": 204
     },
     {
       "name": "亮剑",
@@ -5190,7 +5037,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2941
+      "ms": 2103
     },
     {
       "name": "仙剑奇侠传",
@@ -5198,7 +5045,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 3355
+      "ms": 1210
     },
     {
       "name": "优优宝贝",
@@ -5206,7 +5053,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "unknown",
-      "ms": 560
+      "ms": 297
     },
     {
       "name": "伪装者",
@@ -5214,7 +5061,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 3431
+      "ms": 2497
     },
     {
       "name": "使徒行者",
@@ -5222,7 +5069,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 2648
+      "ms": 2002
     },
     {
       "name": "信大",
@@ -5230,7 +5077,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 86
+      "ms": 82
     },
     {
       "name": "倚天屠龙记",
@@ -5238,7 +5085,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 3153
+      "ms": 2949
     },
     {
       "name": "刑事侦缉档案",
@@ -5246,7 +5093,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 3342
+      "ms": 1797
     },
     {
       "name": "创世纪",
@@ -5254,7 +5101,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 734
+      "ms": 1560
+    },
+    {
+      "name": "千禧经典",
+      "url": "http://cdn9.163189.xyz/smt3.1.1.php?id=Tvbclassic",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4278
     },
     {
       "name": "唐诡之西行",
@@ -5262,7 +5117,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2970
+      "ms": 909
     },
     {
       "name": "喜羊羊与灰太狼",
@@ -5270,7 +5125,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 3068
+      "ms": 677
     },
     {
       "name": "四海钓鱼",
@@ -5278,7 +5133,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 338
+      "ms": 301
     },
     {
       "name": "士兵突击",
@@ -5286,7 +5141,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2292
+      "ms": 1579
     },
     {
       "name": "大唐双龙传",
@@ -5294,7 +5149,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 628
+      "ms": 2224
     },
     {
       "name": "大时代",
@@ -5302,7 +5157,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2853
+      "ms": 1834
     },
     {
       "name": "大秦赋",
@@ -5310,7 +5165,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2133
+      "ms": 2398
     },
     {
       "name": "天龙八部",
@@ -5318,7 +5173,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2087
+      "ms": 690
     },
     {
       "name": "如懿传",
@@ -5326,7 +5181,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 694
+      "ms": 914
     },
     {
       "name": "妙手仁心",
@@ -5334,7 +5189,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2013
+      "ms": 698
     },
     {
       "name": "宇宙科幻合集",
@@ -5342,7 +5197,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1546
+      "ms": 895
     },
     {
       "name": "寻秦记",
@@ -5350,7 +5205,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 602
+      "ms": 2077
     },
     {
       "name": "封神榜",
@@ -5358,7 +5213,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1722
+      "ms": 632
     },
     {
       "name": "射雕英雄传",
@@ -5366,7 +5221,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1531
+      "ms": 1578
     },
     {
       "name": "少年包青天第一部",
@@ -5374,7 +5229,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1249
+      "ms": 1780
     },
     {
       "name": "少年包青天第三部",
@@ -5382,7 +5237,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1475
+      "ms": 1689
     },
     {
       "name": "少年包青天第二部",
@@ -5390,7 +5245,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1510
+      "ms": 7293
     },
     {
       "name": "庆余年",
@@ -5398,7 +5253,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 645
+      "ms": 731
     },
     {
       "name": "康熙微服私访记",
@@ -5406,7 +5261,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 595
+      "ms": 2102
     },
     {
       "name": "康熙王朝",
@@ -5414,7 +5269,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 616
+      "ms": 1665
     },
     {
       "name": "延禧攻略",
@@ -5422,7 +5277,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 593
+      "ms": 695
     },
     {
       "name": "我是特种兵之利刃出鞘",
@@ -5430,7 +5285,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1205
+      "ms": 1224
     },
     {
       "name": "扫黄先锋",
@@ -5438,7 +5293,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1314
+      "ms": 2180
     },
     {
       "name": "新三国",
@@ -5446,15 +5301,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 633
+      "ms": 675
     },
     {
       "name": "新三国（斗鱼）",
       "url": "https://live.metshop.top/douyu/5908256",
       "ok": true,
       "httpStatus": 200,
-      "kind": "media",
-      "ms": 2053
+      "kind": "hls",
+      "ms": 5252
     },
     {
       "name": "新水浒传",
@@ -5462,7 +5317,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 620
+      "ms": 481
     },
     {
       "name": "新白娘子传奇",
@@ -5470,7 +5325,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1467
+      "ms": 982
     },
     {
       "name": "新视觉HD",
@@ -5478,7 +5333,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 215
+      "ms": 186
     },
     {
       "name": "无心法师",
@@ -5486,7 +5341,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1070
+      "ms": 284
     },
     {
       "name": "春晚1983",
@@ -5494,7 +5349,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 607
+      "ms": 1656
     },
     {
       "name": "春晚1984",
@@ -5502,7 +5357,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 370
+      "ms": 1626
     },
     {
       "name": "春晚1985",
@@ -5510,7 +5365,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 520
+      "ms": 1696
     },
     {
       "name": "春晚1986",
@@ -5518,7 +5373,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 514
+      "ms": 1694
     },
     {
       "name": "春晚1987",
@@ -5526,7 +5381,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 400
+      "ms": 1725
     },
     {
       "name": "春晚1988",
@@ -5534,7 +5389,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 345
+      "ms": 1738
     },
     {
       "name": "春晚1989",
@@ -5542,7 +5397,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 245
+      "ms": 1953
     },
     {
       "name": "春晚1991",
@@ -5550,7 +5405,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 233
+      "ms": 1928
     },
     {
       "name": "春晚1999",
@@ -5558,7 +5413,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 207
+      "ms": 1851
     },
     {
       "name": "春晚2008",
@@ -5566,7 +5421,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 129
+      "ms": 1866
     },
     {
       "name": "春晚2011",
@@ -5574,7 +5429,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 973
+      "ms": 1995
     },
     {
       "name": "春晚2015",
@@ -5582,7 +5437,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 299
+      "ms": 1826
     },
     {
       "name": "春晚2017",
@@ -5590,7 +5445,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 452
+      "ms": 2016
     },
     {
       "name": "春晚2020",
@@ -5598,7 +5453,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 461
+      "ms": 2006
     },
     {
       "name": "春晚2021",
@@ -5606,7 +5461,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 500
+      "ms": 1971
     },
     {
       "name": "春晚2022",
@@ -5614,7 +5469,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 492
+      "ms": 1943
     },
     {
       "name": "春晚2025",
@@ -5622,7 +5477,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 604
+      "ms": 1863
     },
     {
       "name": "柳舟计",
@@ -5630,7 +5485,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 968
+      "ms": 1094
     },
     {
       "name": "梦中的那片海",
@@ -5638,7 +5493,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 750
+      "ms": 1869
     },
     {
       "name": "楚汉骄雄",
@@ -5646,7 +5501,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1686
+      "ms": 1555
     },
     {
       "name": "欢乐颂",
@@ -5654,7 +5509,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 848
+      "ms": 403
     },
     {
       "name": "法政先锋",
@@ -5662,7 +5517,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1467
+      "ms": 1133
     },
     {
       "name": "洗冤录",
@@ -5670,7 +5525,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 844
+      "ms": 471
     },
     {
       "name": "活佛济公3",
@@ -5678,7 +5533,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 836
+      "ms": 301
     },
     {
       "name": "流水迢迢",
@@ -5686,7 +5541,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 761
+      "ms": 1792
+    },
+    {
+      "name": "港台电视31",
+      "url": "https://cdn5.163189.xyz/live/rthk31/stream.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 1081
+    },
+    {
+      "name": "港台电视32",
+      "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 1062
     },
     {
       "name": "澳视澳门",
@@ -5694,7 +5565,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1168
+      "ms": 1570
     },
     {
       "name": "灌篮高手",
@@ -5702,7 +5573,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 689
+      "ms": 1270
     },
     {
       "name": "爱情公寓",
@@ -5710,15 +5581,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 826
+      "ms": 505
     },
     {
       "name": "爱情公寓（斗鱼）",
       "url": "https://live.metshop.top/douyu/4105989",
       "ok": true,
       "httpStatus": 200,
-      "kind": "media",
-      "ms": 1457
+      "kind": "hls",
+      "ms": 5484
     },
     {
       "name": "父母爱情",
@@ -5726,7 +5597,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 925
+      "ms": 1402
     },
     {
       "name": "狂飙",
@@ -5734,7 +5605,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 673
+      "ms": 740
     },
     {
       "name": "猫和老鼠",
@@ -5742,7 +5613,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1028
+      "ms": 1113
     },
     {
       "name": "环球旅游",
@@ -5750,7 +5621,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 215
+      "ms": 297
     },
     {
       "name": "环球电视",
@@ -5758,7 +5629,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1311
+      "ms": 1045
     },
     {
       "name": "生态环境",
@@ -5766,7 +5637,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "unknown",
-      "ms": 337
+      "ms": 494
     },
     {
       "name": "知否知否",
@@ -5774,7 +5645,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1334
+      "ms": 1349
     },
     {
       "name": "神探狄仁杰第一部",
@@ -5782,15 +5653,23 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1689
+      "ms": 648
+    },
+    {
+      "name": "神探狄仁杰第三部",
+      "url": "https://live.metshop.top/douyu/6027991",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5248
     },
     {
       "name": "神探狄仁杰第二部",
       "url": "https://live.metshop.top/douyu/12655359",
       "ok": true,
       "httpStatus": 200,
-      "kind": "media",
-      "ms": 701
+      "kind": "hls",
+      "ms": 5264
     },
     {
       "name": "神雕侠侣",
@@ -5798,7 +5677,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 749
+      "ms": 952
     },
     {
       "name": "美亚C+",
@@ -5806,7 +5685,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 862
+      "ms": 693
     },
     {
       "name": "芈月传",
@@ -5814,7 +5693,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 775
+      "ms": 677
     },
     {
       "name": "西游记",
@@ -5822,7 +5701,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 653
+      "ms": 1082
     },
     {
       "name": "西游记后传",
@@ -5830,15 +5709,15 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1426
+      "ms": 1206
     },
     {
       "name": "西游记续集",
       "url": "https://live.metshop.top/douyu/3113309",
       "ok": true,
       "httpStatus": 200,
-      "kind": "media",
-      "ms": 928
+      "kind": "hls",
+      "ms": 5457
     },
     {
       "name": "谈判专家",
@@ -5846,7 +5725,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1060
+      "ms": 881
     },
     {
       "name": "车迷频道",
@@ -5854,7 +5733,7 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "unknown",
-      "ms": 338
+      "ms": 317
     },
     {
       "name": "重温经典",
@@ -5862,7 +5741,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1994
+      "ms": 2153
     },
     {
       "name": "铁齿铜牙纪晓岚",
@@ -5870,7 +5749,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 614
+      "ms": 720
     },
     {
       "name": "陈情令",
@@ -5878,7 +5757,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 1427
+      "ms": 462
     },
     {
       "name": "隋唐英雄传",
@@ -5886,7 +5765,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 2688
+      "ms": 1838
     },
     {
       "name": "雪豹",
@@ -5894,7 +5773,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 720
+      "ms": 733
     },
     {
       "name": "鬼吹灯之怒晴湘西",
@@ -5902,7 +5781,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 757
+      "ms": 548
     },
     {
       "name": "鬼吹灯之龙岭迷窟",
@@ -5910,7 +5789,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 602
+      "ms": 724
     },
     {
       "name": "鹿鼎记",
@@ -5918,7 +5797,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
-      "ms": 572
+      "ms": 790
     },
     {
       "name": "Anhui TV (1080p)",
@@ -5926,7 +5805,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 814
+      "ms": 713
     },
     {
       "name": "Anshun Comprehensive News Channel",
@@ -5934,7 +5813,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 591
+      "ms": 592
     },
     {
       "name": "Beijing Satellite TV [Not 24/7]",
@@ -5951,7 +5830,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 5409
+      "ms": 2258
     },
     {
       "name": "Bingtuan Satellite TV (540p) [Not 24/7]",
@@ -5960,7 +5839,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "BRTV Kaku Childrens Channel",
@@ -5969,7 +5848,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 7999
     },
     {
       "name": "CCTV-1 HD (1080p)",
@@ -5977,15 +5856,15 @@
       "ok": false,
       "httpStatus": 200,
       "kind": "unknown",
-      "ms": 32
+      "ms": 117
     },
     {
       "name": "CCTV-4K HD (1080p)",
       "url": "http://198.204.240.250:82/live/cctv4k.m3u8",
-      "ok": true,
+      "ok": false,
       "httpStatus": 200,
-      "kind": "hls",
-      "ms": 990
+      "kind": "unknown",
+      "ms": 239
     },
     {
       "name": "CCTV-5+ (1080p)",
@@ -5993,7 +5872,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1299
+      "ms": 766
     },
     {
       "name": "CCTV-6 [Geo-blocked]",
@@ -6001,7 +5880,7 @@
       "ok": false,
       "httpStatus": 500,
       "kind": "unknown",
-      "ms": 1920
+      "ms": 1015
     },
     {
       "name": "CCTV-6 HD (1080p)",
@@ -6009,7 +5888,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 57
+      "ms": 177
     },
     {
       "name": "CCTV-13 HD (1080p)",
@@ -6017,7 +5896,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 5185
+      "ms": 1925
     },
     {
       "name": "CCTV-Health (1080p)",
@@ -6025,7 +5904,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 129
+      "ms": 183
     },
     {
       "name": "CCTV-World Geography SD (1080p)",
@@ -6033,7 +5912,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 158
+      "ms": 155
     },
     {
       "name": "CETV-1 (576p)",
@@ -6042,7 +5921,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "CETV-2 (576p)",
@@ -6051,7 +5930,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "CHC Action (1080p)",
@@ -6060,7 +5939,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "CHC Home Theater (1080p)",
@@ -6069,7 +5948,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "China Weather Channel (576p) [Not 24/7]",
@@ -6078,7 +5957,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 7999
+      "ms": 8000
     },
     {
       "name": "Chuzhou News Channel (1080p)",
@@ -6087,7 +5966,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 4289
+      "ms": 1233
     },
     {
       "name": "Chuzhou Public Channel (400p)",
@@ -6096,7 +5975,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 4278
+      "ms": 1175
     },
     {
       "name": "Chuzhou Science & Education Channel (400p)",
@@ -6105,7 +5984,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 4237
+      "ms": 1130
     },
     {
       "name": "CND Film Discovery Channel (576p)",
@@ -6114,7 +5993,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "CND Film Middle School Channel",
@@ -6122,7 +6001,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 6059
+      "ms": 1845
     },
     {
       "name": "Documentary Humanities Channel (1080p)",
@@ -6139,7 +6018,7 @@
       "ok": false,
       "httpStatus": 404,
       "kind": "unknown",
-      "ms": 891
+      "ms": 233
     },
     {
       "name": "Dunhuang TV (1080p)",
@@ -6166,7 +6045,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 247
+      "ms": 203
     },
     {
       "name": "Golden Eagle Cartoon (576p)",
@@ -6183,7 +6062,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3257
+      "ms": 481
     },
     {
       "name": "Guizhou TV (576p)",
@@ -6192,7 +6071,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "Hebi News Channel (480p) [Not 24/7]",
@@ -6200,7 +6079,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 3361
+      "ms": 828
     },
     {
       "name": "Heilongjiang TV (1080p)",
@@ -6209,7 +6088,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "Hezheng TV",
@@ -6218,7 +6097,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 7999
+      "ms": 8000
     },
     {
       "name": "High Channel TV (1080p)",
@@ -6235,7 +6114,7 @@
       "ok": false,
       "httpStatus": 404,
       "kind": "unknown",
-      "ms": 880
+      "ms": 469
     },
     {
       "name": "Hunan News Channel [Geo-blocked]",
@@ -6243,7 +6122,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 1417
+      "ms": 1280
     },
     {
       "name": "Hunan Politics & Law Channel [Geo-blocked]",
@@ -6251,7 +6130,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 1654
+      "ms": 956
     },
     {
       "name": "Hunan Womens Channel [Geo-blocked]",
@@ -6259,7 +6138,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 2022
+      "ms": 703
     },
     {
       "name": "Jiangsu City Channel (576p)",
@@ -6277,7 +6156,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 7999
+      "ms": 8000
     },
     {
       "name": "Jiangsu Movie Channel (576p)",
@@ -6286,7 +6165,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "Jiangsu Public & News Channel (576p)",
@@ -6322,7 +6201,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 7999
     },
     {
       "name": "Jiangxi Children's Channel",
@@ -6330,7 +6209,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 1472
+      "ms": 1463
     },
     {
       "name": "Jiangxi City Channel",
@@ -6338,7 +6217,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 1387
+      "ms": 1854
     },
     {
       "name": "Jiangxi Economy & Life Channel",
@@ -6346,7 +6225,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 1629
+      "ms": 1822
     },
     {
       "name": "Jiangxi Movie Channel",
@@ -6354,7 +6233,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 1419
+      "ms": 1430
     },
     {
       "name": "Jiangxi Public & Agriculture Channel",
@@ -6362,7 +6241,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 1640
+      "ms": 1425
     },
     {
       "name": "Jiangxi TV (1080p)",
@@ -6371,7 +6250,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "Jiuquan TV News Comprehensive Channel (576p)",
@@ -6380,7 +6259,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "Liangshan TV [Not 24/7]",
@@ -6389,7 +6268,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 7999
     },
     {
       "name": "Liaoning TV (1080p)",
@@ -6406,7 +6285,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 1277
+      "ms": 917
     },
     {
       "name": "Nei Monggol TV 2 Mongolian Culture Channel",
@@ -6415,7 +6294,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 0
+      "ms": 1
     },
     {
       "name": "Ningxia Satellite Channel (576p)",
@@ -6424,7 +6303,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "Pingxiang TV News Channel (576p) [Not 24/7]",
@@ -6433,7 +6312,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 1730
+      "ms": 720
     },
     {
       "name": "Qinghai TV (576p)",
@@ -6469,7 +6348,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "QTV-6",
@@ -6478,7 +6357,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "Shandong Satellite TV (720p)",
@@ -6487,7 +6366,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "Shandong TV (1080p)",
@@ -6496,7 +6375,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "Shandong TV Agricultural Science Channel (406p) [Geo-blocked]",
@@ -6504,7 +6383,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 616
+      "ms": 372
     },
     {
       "name": "Shandong TV Children's Channel (406p) [Geo-blocked]",
@@ -6512,7 +6391,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 515
+      "ms": 332
     },
     {
       "name": "Shandong TV Life Channel (1080p) [Geo-blocked]",
@@ -6520,7 +6399,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 404
+      "ms": 332
     },
     {
       "name": "Shandong TV Qilu Channel (1080p) [Geo-blocked]",
@@ -6528,7 +6407,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 27
+      "ms": 312
     },
     {
       "name": "Shandong TV Sports Channel (1080p) [Geo-blocked]",
@@ -6536,7 +6415,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 13
+      "ms": 297
     },
     {
       "name": "Shandong TV Variety Channel (406p) [Geo-blocked]",
@@ -6544,7 +6423,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 13
+      "ms": 10
     },
     {
       "name": "Shenzhen Satellite TV (2160p)",
@@ -6552,7 +6431,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 1298
+      "ms": 1681
     },
     {
       "name": "Sichuan Satellite TV (576p)",
@@ -6570,7 +6449,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 126
+      "ms": 113
     },
     {
       "name": "Tianjin TV (1080p)",
@@ -6579,7 +6458,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 7999
+      "ms": 8001
     },
     {
       "name": "Xi'an Business Information Channel (180p) [Not 24/7]",
@@ -6588,7 +6467,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 1175
+      "ms": 822
     },
     {
       "name": "Xi'an Silk Road Channel (404p) [Not 24/7]",
@@ -6597,7 +6476,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 40
+      "ms": 871
     },
     {
       "name": "Xinjiang TV 1",
@@ -6606,7 +6485,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "Xinjiang TV 8",
@@ -6614,7 +6493,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 575
+      "ms": 558
     },
     {
       "name": "Xuzhou Economic Life Channel (1080p)",
@@ -6626,13 +6505,21 @@
       "ms": 8000
     },
     {
+      "name": "Yanbian Cinese Comprehensive Channel [Not 24/7]",
+      "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2513
+    },
+    {
       "name": "Yanbian Satellite TV (576p)",
       "url": "http://223.110.245.139/PLTV/4/224/3221227008/index.m3u8",
       "ok": false,
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 7999
+      "ms": 8001
     },
     {
       "name": "You Man Cartoon Channel (576p)",
@@ -6641,7 +6528,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 7999
     },
     {
       "name": "Yunnan Satellite TV (1080p)",
@@ -6650,7 +6537,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 7999
     },
     {
       "name": "Zhejiang Satellite TV (1080p)",
@@ -6677,7 +6564,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "Celestial Movies (576i)",
@@ -6685,7 +6572,7 @@
       "ok": false,
       "httpStatus": 401,
       "kind": "unknown",
-      "ms": 5428
+      "ms": 5354
     },
     {
       "name": "Golden Jade (1080p)",
@@ -6694,7 +6581,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "Hong Kong International Business Channel (1080p) [Geo-blocked]",
@@ -6702,7 +6589,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 161
+      "ms": 119
     },
     {
       "name": "HOY Infotainment (1080p) [Geo-blocked]",
@@ -6710,7 +6597,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 123
+      "ms": 94
     },
     {
       "name": "HOY TV (1080p) [Geo-blocked]",
@@ -6718,7 +6605,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 111
+      "ms": 96
     },
     {
       "name": "Jade (1080p)",
@@ -6727,7 +6614,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "Mei Ah Movie Channel (1080p)",
@@ -6736,7 +6623,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 7999
+      "ms": 8000
     },
     {
       "name": "Pet Club TV (1080p)",
@@ -6744,7 +6631,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 810
+      "ms": 620
     },
     {
       "name": "Phoenix Chinese Channel (720p)",
@@ -6753,7 +6640,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 7999
     },
     {
       "name": "Phoenix InfoNews Channel (720p)",
@@ -6762,7 +6649,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 7999
     },
     {
       "name": "RTHK TV 31 (1080p) [Geo-blocked]",
@@ -6770,7 +6657,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 368
+      "ms": 824
     },
     {
       "name": "RTHK TV 32 (1080p) [Geo-blocked]",
@@ -6778,7 +6665,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 270
+      "ms": 155
     },
     {
       "name": "RTHK TV 33 (1080p) [Geo-blocked]",
@@ -6786,7 +6673,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 252
+      "ms": 270
     },
     {
       "name": "RTHK TV 34 (1080p) [Geo-blocked]",
@@ -6794,7 +6681,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 281
+      "ms": 320
     },
     {
       "name": "RTHK TV 35 (1080p) [Geo-blocked]",
@@ -6802,7 +6689,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 234
+      "ms": 408
     },
     {
       "name": "ViuTV (1080i)",
@@ -6810,31 +6697,25 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 94
+      "ms": 444
     },
     {
       "name": "Animax Asia Taiwan",
       "url": "http://125.227.210.55:3056/VideoInput/play.ts",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 393
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "AXN Asia Taiwan (1080p)",
       "url": "http://125.227.210.55:4050/VideoInput/play.ts",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 410
-    },
-    {
-      "name": "Beautiful Life TV (720p)",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 756
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "CGNTV Chinese (1080p)",
@@ -6842,15 +6723,16 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 677
+      "ms": 327
     },
     {
       "name": "Cinemax Asia Taiwan (1080p)",
       "url": "http://125.227.210.55:1001/VideoInput/play.ts",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 469
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "CTi Variety (720p)",
@@ -6868,7 +6750,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 264
+      "ms": 213
     },
     {
       "name": "DaAi 1 (720p)",
@@ -6876,7 +6758,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 493
+      "ms": 606
     },
     {
       "name": "DaAi 2 (1080p)",
@@ -6885,15 +6767,16 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 213
+      "ms": 399
     },
     {
       "name": "Discovery Asia Taiwan (1080p)",
       "url": "http://125.227.210.55:1004/VideoInput/play.ts",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 414
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000
     },
     {
       "name": "EBC Financial News (1080p) [Not 24/7]",
@@ -6902,7 +6785,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 140
+      "ms": 360
     },
     {
       "name": "EBC Foreign Movie",
@@ -6911,7 +6794,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 7999
     },
     {
       "name": "EBC News (1080p) [Not 24/7]",
@@ -6920,7 +6803,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 164
+      "ms": 502
     },
     {
       "name": "FTV (Taiwan) (720p) [Not 24/7]",
@@ -6929,7 +6812,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 119
+      "ms": 202
     },
     {
       "name": "FTV One (720p) [Not 24/7]",
@@ -6938,7 +6821,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 97
+      "ms": 463
     },
     {
       "name": "Hakka TV",
@@ -6946,15 +6829,16 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 174
+      "ms": 471
     },
     {
       "name": "HBO Asia Taiwan (1080p)",
       "url": "http://125.227.210.55:1003/VideoInput/play.ts",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 413
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8001
     },
     {
       "name": "Indigenous TV (720p)",
@@ -6962,7 +6846,7 @@
       "ok": false,
       "httpStatus": 403,
       "kind": "unknown",
-      "ms": 105
+      "ms": 336
     },
     {
       "name": "MOMO TV (1080p)",
@@ -6971,7 +6855,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 187
+      "ms": 176
     },
     {
       "name": "NTD TV Asia-Pacific",
@@ -6979,7 +6863,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 342
+      "ms": 454
     },
     {
       "name": "PTS 3",
@@ -6988,7 +6872,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "SET News (1080p) [Geo-blocked]",
@@ -6997,7 +6881,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 85
+      "ms": 6
     },
     {
       "name": "SJTV",
@@ -7014,7 +6898,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1145
+      "ms": 1089
     },
     {
       "name": "TTV (Taiwan) (720p)",
@@ -7023,7 +6907,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "TVBS News [Geo-blocked]",
@@ -7032,7 +6916,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "fetch failed",
-      "ms": 272
+      "ms": 64
     },
     {
       "name": "WXTV (480p)",
@@ -7040,7 +6924,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1008
+      "ms": 807
     },
     {
       "name": "Canal Macau (720p) [Not 24/7]",
@@ -7049,7 +6933,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "Lotus TV (720p)",
@@ -7057,7 +6941,7 @@
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
-      "ms": 1705
+      "ms": 952
     },
     {
       "name": "TDM Entertainment (720p)",
@@ -7066,7 +6950,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8000
+      "ms": 8001
     },
     {
       "name": "TDM Information (720p) [Not 24/7]",
@@ -7075,7 +6959,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8002
+      "ms": 8000
     },
     {
       "name": "TDM Ou Mun (720p)",
@@ -7084,7 +6968,7 @@
       "httpStatus": 0,
       "kind": "error",
       "error": "This operation was aborted",
-      "ms": 8001
+      "ms": 8000
     },
     {
       "name": "TDM Sports (720p)",
@@ -7105,21 +6989,395 @@
       "ms": 8000
     },
     {
+      "name": "CCTV8",
+      "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 1451,
+      "stale": true
+    },
+    {
+      "name": "CCTV-9 纪录",
+      "url": "https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=a8fa9358e2e17ee66d5c6e2314e388d4",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4948,
+      "stale": true
+    },
+    {
+      "name": "CCTV17",
+      "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "media",
+      "ms": 5896,
+      "stale": true
+    },
+    {
+      "name": "CGNT 新闻频道",
+      "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4319,
+      "stale": true
+    },
+    {
+      "name": "兵器科技",
+      "url": "https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "media",
+      "ms": 4553,
+      "stale": true
+    },
+    {
+      "name": "第一财经",
+      "url": "http://8.138.7.223/tv/shtv.php?id=dycj",
+      "ok": false,
+      "httpStatus": 200,
+      "kind": "unknown",
+      "ms": 733,
+      "stale": true
+    },
+    {
+      "name": "金川新闻综合",
+      "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4284,
+      "stale": true
+    },
+    {
+      "name": "浙江国际",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 296,
+      "stale": true
+    },
+    {
+      "name": "太谷新闻综合",
+      "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3927,
+      "stale": true
+    },
+    {
+      "name": "广州综合",
+      "url": "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3668,
+      "stale": true
+    },
+    {
+      "name": "龙华戏剧",
+      "url": "https://cdn8.163189.xyz/live/lhxj/stream.m3u8",
+      "ok": false,
+      "httpStatus": 200,
+      "kind": "html",
+      "ms": 7382,
+      "stale": true
+    },
+    {
+      "name": "龙华电影",
+      "url": "https://cdn8.163189.xyz/live/lhdy/stream.m3u8",
+      "ok": false,
+      "httpStatus": 200,
+      "kind": "html",
+      "ms": 7012,
+      "stale": true
+    },
+    {
+      "name": "龙华经典",
+      "url": "https://cdn8.163189.xyz/live/lhjd/stream.m3u8",
+      "ok": false,
+      "httpStatus": 429,
+      "kind": "unknown",
+      "ms": 2992,
+      "stale": true
+    },
+    {
+      "name": "兵团五师双河新闻综合",
+      "url": "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=",
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8000,
+      "stale": true
+    },
+    {
+      "name": "辽宁都市",
+      "url": "http://120.76.248.139/live/bfgd/4200000068.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 444,
+      "stale": true
+    },
+    {
+      "name": "任丘综合",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2843,
+      "stale": true
+    },
+    {
+      "name": "兴隆综合",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8001,
+      "stale": true
+    },
+    {
+      "name": "河北农民",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd",
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 8001,
+      "stale": true
+    },
+    {
+      "name": "邢台综合",
+      "url": "https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 6712,
+      "stale": true
+    },
+    {
+      "name": "之江纪录",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5606,
+      "stale": true
+    },
+    {
+      "name": "庆元综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4283,
+      "stale": true
+    },
+    {
+      "name": "松阳综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5900,
+      "stale": true
+    },
+    {
+      "name": "武义新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 5484,
+      "stale": true
+    },
+    {
+      "name": "洞头综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 4401,
+      "stale": true
+    },
+    {
+      "name": "浙江少儿",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3905,
+      "stale": true
+    },
+    {
+      "name": "浙江教科影视",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8",
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "This operation was aborted",
+      "ms": 7999,
+      "stale": true
+    },
+    {
+      "name": "浙江经济",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3657,
+      "stale": true
+    },
+    {
+      "name": "缙云综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3256,
+      "stale": true
+    },
+    {
+      "name": "萧山生活",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3247,
+      "stale": true
+    },
+    {
+      "name": "龙游生活娱乐",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 3018,
+      "stale": true
+    },
+    {
+      "name": "凤凰中文",
+      "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv",
+      "ok": false,
+      "httpStatus": 0,
+      "kind": "error",
+      "error": "fetch failed",
+      "ms": 944,
+      "stale": true
+    },
+    {
+      "name": "凤凰资讯",
+      "url": "http://r.jdshipin.com/0Rp07",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2709,
+      "stale": true
+    },
+    {
+      "name": "云霄综合",
+      "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 2639,
+      "stale": true
+    },
+    {
+      "name": "浙江经视",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 193,
+      "stale": true
+    },
+    {
+      "name": "辽宁公共",
+      "url": "http://120.76.248.139/live/bfgd/4200000077.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 354,
+      "stale": true
+    },
+    {
+      "name": "辽宁生活",
+      "url": "http://120.76.248.139/live/bfgd/4200000073.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 443,
+      "stale": true
+    },
+    {
+      "name": "辽宁经济",
+      "url": "http://120.76.248.139/live/bfgd/4200000480.m3u8",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 444,
+      "stale": true
+    },
+    {
+      "name": "HOY TV",
+      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=hoytv",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 178,
+      "stale": true
+    },
+    {
+      "name": "VIUTV",
+      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 115,
+      "stale": true
+    },
+    {
+      "name": "翡翠台",
+      "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct4",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 1428,
+      "stale": true
+    },
+    {
+      "name": "TVB星河",
+      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=xinghe",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 349,
+      "stale": true
+    },
+    {
+      "name": "TVB Plus",
+      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=j2",
+      "ok": true,
+      "httpStatus": 200,
+      "kind": "hls",
+      "ms": 116,
+      "stale": true
+    },
+    {
       "name": "CCTV-9 纪录",
       "url": "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=505b39420f3c9381eec76c7cf4779703",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
       "ms": 6199,
-      "stale": true
-    },
-    {
-      "name": "CCTV17",
-      "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 7513,
       "stale": true
     },
     {
@@ -7195,39 +7453,12 @@
       "stale": true
     },
     {
-      "name": "汶川新闻综合",
-      "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 2018,
-      "stale": true
-    },
-    {
-      "name": "津南一套",
-      "url": "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 2318,
-      "stale": true
-    },
-    {
       "name": "浙江国际",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
       "ms": 195,
-      "stale": true
-    },
-    {
-      "name": "浙江经济生活",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 2799,
       "stale": true
     },
     {
@@ -7294,15 +7525,6 @@
       "stale": true
     },
     {
-      "name": "凤凰中文",
-      "url": "http://r.jdshipin.com/cCCzW",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 5368,
-      "stale": true
-    },
-    {
       "name": "福建旅游",
       "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
       "ok": true,
@@ -7312,30 +7534,12 @@
       "stale": true
     },
     {
-      "name": "福建综合",
-      "url": "http://8.138.7.223/tv/fjtv1.php?id=fjzh",
-      "ok": false,
-      "httpStatus": 502,
-      "kind": "unknown",
-      "ms": 1355,
-      "stale": true
-    },
-    {
       "name": "华丽翡翠台",
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=huali2",
       "ok": true,
       "httpStatus": 200,
       "kind": "hls",
       "ms": 67,
-      "stale": true
-    },
-    {
-      "name": "神探狄仁杰第三部",
-      "url": "https://live.metshop.top/douyu/6027991",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 900,
       "stale": true
     },
     {
@@ -7375,15 +7579,6 @@
       "stale": true
     },
     {
-      "name": "兵器科技",
-      "url": "https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "media",
-      "ms": 2973,
-      "stale": true
-    },
-    {
       "name": "广东卫视",
       "url": "http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
@@ -7391,15 +7586,6 @@
       "kind": "error",
       "error": "This operation was aborted",
       "ms": 8000,
-      "stale": true
-    },
-    {
-      "name": "浙江国际",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 1819,
       "stale": true
     },
     {
@@ -7421,16 +7607,6 @@
       "stale": true
     },
     {
-      "name": "凤凰资讯",
-      "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "fetch failed",
-      "ms": 877,
-      "stale": true
-    },
-    {
       "name": "凤凰香港",
       "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv",
       "ok": false,
@@ -7438,42 +7614,6 @@
       "kind": "error",
       "error": "fetch failed",
       "ms": 881,
-      "stale": true
-    },
-    {
-      "name": "辽宁公共",
-      "url": "http://120.76.248.139/live/bfgd/4200000481.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 391,
-      "stale": true
-    },
-    {
-      "name": "辽宁生活",
-      "url": "http://dassby.qqff.top:99/live/辽宁生活/index.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 1129,
-      "stale": true
-    },
-    {
-      "name": "HOY TV",
-      "url": "http://r.jdshipin.com/sFw4S",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 38,
-      "stale": true
-    },
-    {
-      "name": "ViuTV",
-      "url": "http://r.jdshipin.com/TcKr2",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 787,
       "stale": true
     },
     {
@@ -7523,28 +7663,8 @@
       "stale": true
     },
     {
-      "name": "开化国家公园",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001,
-      "stale": true
-    },
-    {
       "name": "浙江新闻",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?",
-      "ok": false,
-      "httpStatus": 0,
-      "kind": "error",
-      "error": "This operation was aborted",
-      "ms": 8001,
-      "stale": true
-    },
-    {
-      "name": "浙江钱江",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
       "ok": false,
       "httpStatus": 0,
       "kind": "error",
@@ -7578,24 +7698,6 @@
       "httpStatus": 200,
       "kind": "hls",
       "ms": 1107,
-      "stale": true
-    },
-    {
-      "name": "翡翠台",
-      "url": "http://r.jdshipin.com/GeWKr",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 954,
-      "stale": true
-    },
-    {
-      "name": "TVB Plus",
-      "url": "http://r.jdshipin.com/Nr5jq",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 1262,
       "stale": true
     },
     {
@@ -7663,15 +7765,6 @@
       "stale": true
     },
     {
-      "name": "辽宁都市",
-      "url": "http://dassby.qqff.top:99/live/辽宁都市/index.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 616,
-      "stale": true
-    },
-    {
       "name": "文成综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed",
       "ok": true,
@@ -7681,30 +7774,12 @@
       "stale": true
     },
     {
-      "name": "浙江民生休闲",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 322,
-      "stale": true
-    },
-    {
       "name": "福建旅游",
       "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
       "ok": true,
       "httpStatus": 200,
       "kind": "media",
       "ms": 203,
-      "stale": true
-    },
-    {
-      "name": "辽宁经济",
-      "url": "http://dassby.qqff.top:99/live/辽宁经济/index.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 589,
       "stale": true
     },
     {
@@ -7777,15 +7852,6 @@
       "httpStatus": 200,
       "kind": "hls",
       "ms": 958,
-      "stale": true
-    },
-    {
-      "name": "上虞文化影院",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 459,
       "stale": true
     },
     {
@@ -8374,15 +8440,6 @@
       "stale": true
     },
     {
-      "name": "邢台综合",
-      "url": "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 473,
-      "stale": true
-    },
-    {
       "name": "浙江民生",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8",
       "ok": true,
@@ -8491,24 +8548,6 @@
       "stale": true
     },
     {
-      "name": "河北农民",
-      "url": "http://1.94.31.214/php/hebei.php?id=nmpd",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 3518,
-      "stale": true
-    },
-    {
-      "name": "萧山新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 2872,
-      "stale": true
-    },
-    {
       "name": "七龙珠",
       "url": "https://live.ottiptv.cc/huya/11601966",
       "ok": true,
@@ -8614,15 +8653,6 @@
       "httpStatus": 200,
       "kind": "hls",
       "ms": 30,
-      "stale": true
-    },
-    {
-      "name": "TVB星河",
-      "url": "http://r.jdshipin.com/sXuuD",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 40,
       "stale": true
     },
     {
@@ -9091,15 +9121,6 @@
       "stale": true
     },
     {
-      "name": "CCTV-6 电影频道",
-      "url": "https://piccpndks.v.kcdnvip.com/audio/cctv6_2/index.m3u8",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 6638,
-      "stale": true
-    },
-    {
       "name": "CCTV-9 纪录",
       "url": "https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=64eb37409cf588a94550d6d8ff390ec3",
       "ok": true,
@@ -9381,15 +9402,6 @@
       "stale": true
     },
     {
-      "name": "浙江数码时代",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 613,
-      "stale": true
-    },
-    {
       "name": "CCTV-4 中文国际",
       "url": "https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv4_mbd.m3u8?auth_key=1794669300-1-b59134a2ead43d7f783f943c8f535e7bb80c5169575b2e8efcd5b3ddea21b41c-7a6199b86afa221341e6057f74bc3a85&yid=b59134a2ead43d7f783f943c8f535e7bb80c5169575b2e8efcd5b3ddea21b41c",
       "ok": true,
@@ -9433,15 +9445,6 @@
       "kind": "error",
       "error": "This operation was aborted",
       "ms": 8000,
-      "stale": true
-    },
-    {
-      "name": "浙江经济",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?",
-      "ok": true,
-      "httpStatus": 200,
-      "kind": "hls",
-      "ms": 2800,
       "stale": true
     },
     {
